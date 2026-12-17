@@ -1,0 +1,2640 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"><html class="js cssanimations"><head><script>
+      baseUrl = '';
+      var wlxtlang_quxiao = "取消";
+      var wlxtlang_queding = "确定";
+      var wlxtlang_zidongguanbidaojishi = "自动关闭倒计时{0}秒";
+      var wlxtlang_quedingjixu = "确定继续吗？";
+ </script>
+ 
+
+
+  <script src="/f/wlxt/common/languagejs?lang=zh_CN&amp;v=855"></script>
+
+
+
+ <script type="text/javascript" src="/res/app/wlxt/js/jquery.js?v=855"></script>
+  <script type="text/javascript" src="/res/app/wlxt/js/gl.js?v=855"></script>
+ <script type="text/javascript" src="/res/app/wlxt/js/plugin/qtip.js?v=855"></script>
+ <script type="text/javascript" src="/res/app/wlxt/js/plugin/template.js?v=855"></script>
+ <script type="text/javascript" src="/res/app/wlxt/js/plugin/select2/select2.js?v=855"></script>
+  <script src="/res/ui/plugins/showLoading/showLoading.min.js?v=855" type="text/javascript"></script>
+  <script src="/res/js/common/utils.js?v=855"></script>
+  <script src="/res/js/common/dataTablePlugin.js?v=855"></script>
+ <script type="text/javascript" src="/res/app/wlxt/js/plugin/zeroModal/zeroModal.js?v=855"></script>
+  <script src="/res/js/common/myApp.js?v=855"></script>  
+ <script type="text/javascript" language="javascript" src="/res/app/wlxt/js/plugin/datatable/jquery.dataTables.js?v=855"></script>
+ <script type="text/javascript" src="/res/app/wlxt/js/plugin/pagination/jquery.pagination.js?v=855"></script>
+ <script src="/res/ui/plugins/ajaxFileUpload/ajaxfileupload.js?v=855" type="text/javascript"></script>
+ 
+     <!--[if lte IE 9]>
+    <script type="text/javascript"  src="http://www.ijquery.cn/js/html5shiv.js?v=855"></script>
+    <script src="/res/app/wlxt/js/plugin/upload.js?v=855"></script>
+    <![endif]--> 
+ <script src="/res/app/wlxt/js/plugin/upload-cropper/amazeui.min.js?v=855" charset="utf-8"></script>
+    <script src="/res/app/wlxt/js/plugin/upload-cropper/cropper.min.js?v=855" charset="utf-8"></script>
+ <script src="/res/app/wlxt/js/plugin/upload-cropper/mycropper_img.js?v=855"></script>
+  <script type="text/javascript" src="/res/app/wlxt/js/common.js?v=855"></script>
+
+ <script src="/res/app/wlxt/js/plugin/ui/jquery-ui-1.9.2.custom.min.js?v=855" type="text/javascript"></script>
+ <script src="/res/app/wlxt/js/plugin/tag-it/tag-it.js?v=855" type="text/javascript" charset="utf-8"></script>
+ <script type="text/javascript" src="/res/app/wlxt/js/plugin/validate/jquery.validate.js?v=855"></script>
+ <script type="text/javascript" src="/res/app/wlxt/js/plugin/validate/messages_zh.js?v=855"></script>
+
+ 
+    <script type="text/javascript" src="/res/app/wlxt/js/play.js?v=855"></script>
+   <script type="text/javascript">
+   $(document).ready(function() {
+		var hostUrl = window.location.host;
+		var httpUrl = window.location.protocol+"//";
+		var localUrl = window.location.href;
+		var start = hostUrl.length+httpUrl.length+3
+		var end = localUrl.lastIndexOf("/")-8;
+		var testUrl = localUrl.substring(start,end);
+		var thisUrl = localUrl.substring(start,end).replace(/\//g,"_");
+		var strurl = thisUrl.split("_");
+		var i=0;
+		var idurl = "#";
+		while (i<strurl.length){
+			idurl = idurl+strurl[i]+"_";
+			i++;
+		}
+ 		// alert(idurl.substring(0,idurl.length-1));
+		
+		if(idurl.substring(0,idurl.length-1)=="#wlxt_kczy_xszy"){
+			$("#wlxt_kczy_zy").addClass("select");
+		}else if((idurl.substring(0,idurl.length-1)=="#wlxt_index_course_teacher_from01to18Course?wlkcid=") || 
+				(idurl.substring(0,idurl.length-1)=="#wlxt_index_course_student_from01to18Course?wlkcid=")){
+			$("#wlxt_index_course").addClass("select");
+		}else{
+			$(idurl.substring(0,idurl.length-1)).addClass("select");
+		}
+		
+});
+  </script>
+  <script type="text/javascript" src="/component/MathJaxMini/MathJax-extend.js?v=855"></script>
+ 
+
+
+
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>人工智能赋能的数字集成电路设计</title>
+    <link rel="stylesheet" href="/res/app/wlxt/css/zeroModal/zeroModal.css?v=855">
+    <link rel="stylesheet" href="/res/app/wlxt/css/datatable/css/jquery.dataTables.css?v=855">
+    <link rel="stylesheet" type="text/css" href="/res/app/wlxt/font-awesome/css/font-awesome.css?v=855">
+    <link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/common.css?v=855">
+    <link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/muban.css?v=855">
+    <link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/table.css?v=855">
+
+    <script src="/res/app/wlxt/js/plugin/laydate/laydate.js?v=855"></script><link rel="stylesheet" href="https://learn.tsinghua.edu.cn/res/app/wlxt/js/plugin/laydate/theme/default/laydate.css?v=5.0.9" id="layuicss-laydate">
+    <script src="/res/app/wlxt/js/plugin/datatable/jquery.dataTables.js?v=855"></script>
+    <script src="/component/ckeditor/ckeditor.js?v=855"></script><style>.cke{visibility:hidden;}</style>
+    <link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/kechengzuoyeliebiao.css?v=855">
+    <style type="text/css">
+        .detail .calendar .right div p:not(:last-child){height:auto;}
+        .course-w .dataTable#undo{margin-top: 10px;}
+
+        table.dataTable thead th, table.dataTable tbody td{padding-left: 4px!important;padding-right: 4px!important;}
+        label.mycheck input[type="checkbox"]+i{margin-right: 0;}
+        table.dataTable thead th:first-child{width: 0!important;padding-left: 5px!important;}
+        table.dataTable tbody td:first-child {padding-right: 0px!important;}
+        .manual a{margin-right: 0!important;}
+        i.webicon-appendix{vertical-align: text-top;}
+    </style>
+</head>
+<body class="bg">
+
+
+
+
+
+
+
+
+
+
+    <script src="/f/wlxt/common/languagejs?lang=zh_CN&amp;v=855"></script>
+
+
+
+<style>
+ .hidden {display:none}
+ .more {cursor:pointer}
+ .header .right >div a i.shou{display: none;!important;}
+        .header .right >div a i.zhan{display: inline-block;}
+        .header .right >div.active a i.shou{display: inline-block;}
+        .header .right >div.active a i.zhan{display: none;}
+        #dw .fontSize:hover .sizeziti{color:#444!important;}
+        #dw .fontSize:hover{background:#fff;}
+
+</style>
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/zeroModal/zeroModal.css?v=855">
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/myfonts/fonticon.css?v=855">
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/font-awesome/css/font-awesome.css?v=855">
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/upload-cropper/amazeui.min.css?v=855">
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/upload-cropper/amazeui.cropper.css?v=855">
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/upload-cropper/mycropper_img.css?v=855">
+      <script type="text/html" id="searchconspt">
+        <div class="fl course-w clearfix" style="" id="searchpanel">
+            <div class="notice clearfix">
+                <div class="tit clearfix">
+                    <span class="xuetang left">课内搜索</span>
+                </div>
+            </div>
+            <div class="detail clearfix">
+                <form action="" name="form" method="get">
+                    <div class="note_search kenei">
+                    </div>
+                    <div class="navbar" style="margin-top:10px">
+                        {{each tablist value i}}
+                        {{each value.list value j}}
+                        <a href="javascript:void(0)" class="{{if j==tab}}active{{/if}}" id="all" onclick="tabchange({{j}})">{{value.title}} (<span class="count-{{j}}">0</span>)</a>
+                        {{/each}}
+                        {{/each}}
+                    </div>
+                    <ul class="tablist">
+                        <li attr-id="all" style="" id="alltab">
+                            <div id="ggdiv" class="listpanel hidden" style="margin-top: 24px;">
+                                <div class="title">
+                                  	  公告<a onclick="tabchange(1)"class="more">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                               </div>
+                                <table id="ggalltable" class="table dataTable nonum"> </table>
+                            </div>
+ 							<div id="kjdiv"class="listpanel hidden">
+                                <div class="title">
+                             	      文件<a  onclick="tabchange(2)"class="more">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                                </div>
+                                <table id="kjalltable"class="table biji dataTable">   </table>
+                            </div>
+                            <div id="zydiv"class="listpanel hidden">
+                                <div class="title">
+                                 	   作业<a  onclick="tabchange(3)"class="more">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                                </div>
+                                <table id="zyalltable"class="table zuoye dataTable"> </table>
+                            </div>
+                             <div id="tldiv"class="listpanel hidden">
+                                <div class="title">
+                                	讨论<a  class="more"onclick="tabchange(4)">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                               </div>
+                                   <table id="bbsalltable"class="table taolun dataTable">  </table>
+                            </div>
+ 							<div id="dydiv"class="listpanel hidden">
+                                <div class="title">
+                              	     答疑<a  class="more"onclick="tabchange(5)">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                                </div>
+                                <table id="dyalltable"class="table biji dataTable">   </table>
+                            </div>
+                            <div id="bjdiv"class="listpanel hidden">
+                                <div class="title">
+                              	      笔记<a  class="more" onclick="tabchange(6)">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                                </div>
+                                <table id="bjalltable" class="table biji dataTable"></table>
+                            </div>
+                        </li>
+                        <li style="" id="other">
+						<table id="examplesearch" class="nonum"></table>
+                        </li>
+                    </ul>
+                </form>
+            </div>
+        </div>
+    </script>
+    
+  <style>
+  	    .header .right span.teacher-logo {
+  	    position: relative;
+  	    width: 36px;
+  	    height: 36px;
+  	    background: url("/b/wlxt/xt/v_jsxsxx/teacher/queryTxByZjh?zjh=66c86339e1cdd1d9ea73e58d7178ebe2&_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e") no-repeat center;
+  	    background-size:cover;
+  	    vertical-align: middle;
+  	    border-radius: 50%;
+  	    margin-right: 8px;
+    	}
+    	.right >div >a >i[class^="webicon-"]{position:relative;top:-1px;}
+  </style>
+<input type="hidden" id="ggallnum">
+<input type="hidden" id="kjallnum">
+<input type="hidden" id="zyallnum">
+<input type="hidden" id="bbsallnum">
+<input type="hidden" id="dyallnum">
+<input type="hidden" id="bjallnum">
+<input value="2023310938" type="hidden" id="userid">
+<input value="" type="hidden" id="searchkey">
+
+
+ <div id="banner" class="header">
+        <div class="w">
+            <div class="left">
+               
+               
+                <a href="/f/wlxt/index/course/student/"><img src="/res/app/wlxt/img/netcourse_logo.svg" alt="退出"></a>
+               
+                
+               
+            </div>
+            <div class="right">
+                <div id="filtericon" style="position: relative;"><a class="user-log" onclick="javascript:onclick_open();" id="filtericon2">
+                    <span class="teacher-logo" style="display: inline-block;"></span>
+                    唐心如<i class="webicon-godown"></i><i class="webicon-goup"></i></a>
+                    <div class="divbox filter clearfix">
+                        <div class="triangle"></div>
+                        <div class="state_div"></div>
+                        <div class="logo-cot">
+                            <div class="logo-info">
+                                <div class="up-img-cover fl" id="up-img-touch">
+
+                                    <span class="teacher-logo" style="width: 60px;display: inline-block;height: 60px;"></span>
+                                    <div class="logo-bg" style="" id="uploadol">更改头像</div>
+                                </div>
+                                <div class="fl up-img-info">
+                                    <p>
+
+
+
+                                        <label>唐心如</label>
+                                        <label>
+                                        	
+	                                        
+	                                        	同学
+	                                        
+                                        </label>
+                                    </p>
+                                    <p>
+
+                                       <label>
+	                                       	
+												集成电路学院
+											
+											
+                                       </label>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    	
+                    </div>
+                </div>
+
+                <!-- <div><a class="user-log" onclick="javascript:onclick_open();" id="filtericon2">
+                    唐心如<i class="webicon-godown"></i><i class="webicon-goup"></i></a>
+                </div> -->
+                
+                
+                	<div id="setting"><a><i class="webicon-Setup"></i><span>设置</span></a></div>
+                
+                <script type="text/html" id="settings_tip">
+                  <ul style="">
+                    <div class="triangle"></div>
+                    <!-- <li class="fontSize clearfix" id="">
+                        <div class="fl sizeziti">字体大小</div>
+                        <div class="fl setingziti">
+                            <p><span>A</span><span>A</span></p>
+                            <div id="slideThree" class="slideThree">
+                                <input type="checkbox" value="None" id="" name="check" checked="checked">
+                                <label for="slideThree"></label>
+                            </div>
+                        </div>
+                    </li>-->
+                    <!-- <li class="fontbox" style="line-height: 46px;border-bottom: 1px solid #eaeaea;"><span>字体大小</span></li> -->
+					
+						<li style="text-align: left;line-height: 46px;cursor: pointer;padding-left:20px;" id="mail">设置自动提醒邮件</li>
+						
+ 						<li style="text-align: left;line-height: 46px;cursor: pointer;padding-left:20px;" id="stlxfs"><span>设置个人联系方式</i></span></li>
+					
+					
+				</ul>
+                </script>
+                
+                
+                <div><a target="_blank" rel="noopener noreferrer" href="/f/wlxt/common/courseSearch"><i class="webicon-top-search "></i>课程搜索</a></div>
+
+                 
+
+
+                <div><a ref="javascript:void(0);" onclick="switchTo('en_US');"><i class="webicon-en"></i>英文</a></div>
+                
+                
+                <div><a href="/f/wlxt/common/help" target="_blank" rel="noopener noreferrer"><i class="webicon-help"></i>帮助</a></div>
+                <div><a ref="javascript:void(0);" onclick="beforeLogout();"><i class="webicon-out"></i>退出登录</a></div>
+            </div>
+        </div>
+    </div>
+    <script type="text/html" id="IE9tempbigger">
+        <div class="change-logo">
+            <div><a style="text-align: center; display: block;" id="pic"></a></div>
+            <!-- 图片上传框 -->
+            <div class="am-modal am-modal-no-btn up-frame-bj " tabindex="-1" id="doc-modal-1">
+                <div class="am-modal-dialog up-frame-parent up-frame-radius">
+                    <div class="am-modal-hd up-frame-header">
+                        <label>更改头像</label>
+                        <a href="javascript: void(0)" class="am-close am-close-spin" data-am-modal-close>&times;</a>
+                    </div>
+                    <div class="am-modal-bd  up-frame-body clearfix" style="width: 100%;">
+                        <div class="am-g am-fl">
+                            <label class="am-form-group am-form-file"  for='inputImage'>
+                                <div class="am-btn am-btn-default am-btn-sm">选择要上传的文件</div>
+                                <input type="file" id="inputImage">
+								<!--<div><label class="labelmiddle">选择要上传的文件</label></div> -->
+                            </label>
+
+                        </div>
+                        <div class="am-g am-fl">
+                            <div class="up-pre-before up-frame-radius">
+								<img alt="" src="/b/wlxt/xt/v_jsxsxx/teacher/queryTxByZjh?zjh=66c86339e1cdd1d9ea73e58d7178ebe2&_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e" id="image">
+							</div>
+                            <div class="up-pre-after up-frame-radius"></div>
+                            <label class="first_label">裁剪效果预览</label>
+                            <label class=" labelmiddle">此头像用于课程答疑、课程讨论</label>
+                        </div>
+                    </div>
+                    <div class="am-modal-bd  up-frame-footer">
+                        <div class="sub-back">
+
+                            <input id="up-btn-ok" url="/b/wlxt/xt/v_jsxsxx/teacher/uploadZpByZjh?zjh=2023310938&_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e" type="submit" value="确定" class="btn">
+                            <input data-am-modal-close="" type="button" value="取消" class="btn">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 加载框 -->
+            <div class="am-modal am-modal-loading am-modal-no-btn" tabindex="-1" id="my-modal-loading">
+                <div class="am-modal-dialog">
+                    <div class="am-modal-hd">正在上传...</div>
+                    <div class="am-modal-bd">
+                        <span class=""></span>
+                    </div>
+                </div>
+            </div>
+            <!-- 警告框 -->
+            <div class="am-modal am-modal-alert am-modal-active" tabindex="-1" id="my-alert">
+                <div class="am-modal-dialog">
+                    <div class="am-modal-hd mycheck mb10_fts17"><i class="webicon-t_check"></i></div>
+                    <div class="zeromodal-title1" id="alert_content">上传文件失败了！！</div>
+					<div zeromodal-btn-container="f097b83639ae44c0a25ab84265e88f57" class="zeromodal-btn-container">
+						 <button zeromodal-btn-ok="f097b83639ae44c0a25ab84265e88f57" class="btn btn-primary" onclick="onclick_queding();">确定</button>
+					</div>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/html" id="IE9temp">
+        <div class="shade" style="display: none;"></div>
+        <div class="shade_content" style="display: none;">
+            <div class="add-group">更改头像</div>
+            <div class="panel-body clearfix">
+                <div class="logoupload fl">
+                    <div class="btn btn-upload"></div>
+                    <!--<div class="img_place"><img  src="img/hu.jpg" width="80" height="80"></div>-->
+                    <div class="img_place"><img src="/b/wlxt/xt/v_jsxsxx/teacher/queryTxByZjh?zjh=2023310938&_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e" id="img"></div>
+                    <p>选择文件</p>
+                </div>
+                <div class=" fl">
+                    <div class="upload_img"></div>
+                </div>
+                <div class="logoupload fl">
+                    <div id="localImag" class="logopng img_place"><img id="preview" src="/b/wlxt/xt/v_jsxsxx/teacher/queryTxByZjh?zjh=2023310938&_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e"></div>
+                    <input type="file" name="file" id="doc" onchange="setImagePreview(this);">
+                    <p>预览效果</p>
+                </div>
+            </div>
+            <div class="kine">
+                <div class="sub-back clearfix">
+                    <input id="up-btn-ok" url="/b/wlxt/xt/v_jsxsxx/teacher/uploadZpByZjh?zjh=2023310938&_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e" type="submit" value="确定" class="btn">
+                    <input onclick="onclick_close();" type="button" value="取消" class="btn">
+                </div>
+            </div>
+            <div class="shade-close" onclick="onclick_close();"><i class="fa fa-times"></i></div>
+        </div>
+    </script>
+    
+        <div class="change-logo">
+            <div><a style="text-align: center; display: block;" id="pic"></a></div>
+            <!-- 图片上传框 -->
+            <div class="am-modal am-modal-no-btn up-frame-bj " tabindex="-1" id="doc-modal-1">
+                <div class="am-modal-dialog up-frame-parent up-frame-radius">
+                    <div class="am-modal-hd up-frame-header">
+                        <label>更改头像</label>
+                        <a href="javascript: void(0)" class="am-close am-close-spin" data-am-modal-close="">×</a>
+                    </div>
+                    <div class="am-modal-bd  up-frame-body clearfix" style="width: 100%;">
+                        <div class="am-g am-fl">
+                            <label class="am-form-group am-form-file" for="inputImage">
+                                <div class="am-btn am-btn-default am-btn-sm">选择要上传的文件</div>
+                                <input type="file" id="inputImage">
+								<!--<div><label class="labelmiddle">选择要上传的文件</label></div> -->
+                            </label>
+
+                        </div>
+                        <div class="am-g am-fl">
+                            <div class="up-pre-before up-frame-radius">
+								<img alt="" src="/b/wlxt/xt/v_jsxsxx/teacher/queryTxByZjh?zjh=66c86339e1cdd1d9ea73e58d7178ebe2&amp;_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e" id="image" class="cropper-hidden"><div class="cropper-container cropper-bg" style="width: 298px; height: 248px;"><div class="cropper-wrap-box"><div class="cropper-canvas" style="width: 248px; height: 248px; left: 25px; top: 0px;"><img src="https://learn.tsinghua.edu.cn/b/wlxt/xt/v_jsxsxx/teacher/queryTxByZjh?zjh=66c86339e1cdd1d9ea73e58d7178ebe2&amp;_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e" style="width: 248px; height: 248px; margin-left: 0px; margin-top: 0px; transform: none;"></div></div><div class="cropper-drag-box cropper-modal cropper-crop"></div><div class="cropper-crop-box" style="width: 198.4px; height: 198.4px; left: 49.8px; top: 24.8px;"><span class="cropper-view-box"><img src="https://learn.tsinghua.edu.cn/b/wlxt/xt/v_jsxsxx/teacher/queryTxByZjh?zjh=66c86339e1cdd1d9ea73e58d7178ebe2&amp;_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e" style="width: 248px; height: 248px; margin-left: -24.8px; margin-top: -24.8px; transform: none;"></span><span class="cropper-dashed dashed-h"></span><span class="cropper-dashed dashed-v"></span><span class="cropper-center"></span><span class="cropper-face cropper-move"></span><span class="cropper-line line-e" data-action="e"></span><span class="cropper-line line-n" data-action="n"></span><span class="cropper-line line-w" data-action="w"></span><span class="cropper-line line-s" data-action="s"></span><span class="cropper-point point-e" data-action="e"></span><span class="cropper-point point-n" data-action="n"></span><span class="cropper-point point-w" data-action="w"></span><span class="cropper-point point-s" data-action="s"></span><span class="cropper-point point-ne" data-action="ne"></span><span class="cropper-point point-nw" data-action="nw"></span><span class="cropper-point point-sw" data-action="sw"></span><span class="cropper-point point-se" data-action="se"></span></div></div>
+							</div>
+                            <div class="up-pre-after up-frame-radius" style="width: 114px; height: 114px;"><img src="https://learn.tsinghua.edu.cn/b/wlxt/xt/v_jsxsxx/teacher/queryTxByZjh?zjh=66c86339e1cdd1d9ea73e58d7178ebe2&amp;_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e" style="display: block; width: 142.5px; height: 142.5px; min-width: 0px !important; min-height: 0px !important; max-width: none !important; max-height: none !important; margin-left: -14.25px; margin-top: -14.25px; transform: none;"></div>
+                            <label class="first_label">裁剪效果预览</label>
+                            <label class=" labelmiddle">此头像用于课程答疑、课程讨论</label>
+                        </div>
+                    </div>
+                    <div class="am-modal-bd  up-frame-footer">
+                        <div class="sub-back">
+
+                            <input id="up-btn-ok" url="/b/wlxt/xt/v_jsxsxx/teacher/uploadZpByZjh?zjh=2023310938&amp;_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e" type="submit" value="确定" class="btn">
+                            <input data-am-modal-close="" type="button" value="取消" class="btn">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 加载框 -->
+            <div class="am-modal am-modal-loading am-modal-no-btn" tabindex="-1" id="my-modal-loading">
+                <div class="am-modal-dialog">
+                    <div class="am-modal-hd">正在上传...</div>
+                    <div class="am-modal-bd">
+                        <span class=""></span>
+                    </div>
+                </div>
+            </div>
+            <!-- 警告框 -->
+            <div class="am-modal am-modal-alert am-modal-active" tabindex="-1" id="my-alert">
+                <div class="am-modal-dialog">
+                    <div class="am-modal-hd mycheck mb10_fts17"><i class="webicon-t_check"></i></div>
+                    <div class="zeromodal-title1" id="alert_content">上传文件失败了！！</div>
+					<div zeromodal-btn-container="f097b83639ae44c0a25ab84265e88f57" class="zeromodal-btn-container">
+						 <button zeromodal-btn-ok="f097b83639ae44c0a25ab84265e88f57" class="btn btn-primary" onclick="onclick_queding();">确定</button>
+					</div>
+                </div>
+            </div>
+        </div>
+    
+
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/zeroModal/zeroModal.css?v=855">
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/myfonts/style.css?v=855">
+
+<style>
+    .tsk{display: none;}
+    .jg {
+        padding-left: 67px;
+    }
+
+    .jg img {
+        display: inline-block;
+        vertical-align: top;
+    }
+
+    .jg .item {
+        display: inline-block;
+        vertical-align: top;
+        padding-top: 6px;
+    }
+
+    .jg .item p {
+        font-size: 20px;
+        color: #ff9600;
+        line-height: 1;
+    }
+
+    .jg .item p.last {
+        color: #777777;
+        margin-top: 12px;
+    }
+
+    .llq-tb {
+        display: table;
+        margin-top: 54px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .llq-tb .td {
+        display: table-cell;
+        text-align: center;
+        width: 159px;
+        height: 208px;
+    }
+
+    .llq-tb .name {
+        font-size: 18px;
+        color: #666;
+        margin-top: 24px;
+        margin-bottom: 12px;
+    }
+
+    .loadbtn {
+        line-height: 34px;
+        width: 100px;
+        text-align: center;
+        font-size: 14px;
+        display: inline-block;
+        color: #aaa;
+    }
+    a.loadbtn{
+        background-color: #1493f2;
+        border-radius: 17px;
+        color: #fff;
+    }
+
+    .loadbtn:hover {
+        opacity: 0.8;
+    }
+    .tsgrey{position: fixed;top: 0;left: 0;bottom: 0;right: 0;background-color: #000;opacity: 0.3;display: none;}
+    .llq-tb .browser_ic {color: #cccccc;margin-bottom: 26px;}
+    .llq-tb .browser_ic i{font-size: 24px;}
+    .llq-tb .browser_ic i.webicon-Windows{font-size: 20px;}
+
+    
+    
+</style>
+<div class="tsgrey" id="tsgrey" style="display: none;"></div>
+<div zero-unique-container="bd7d5517ce6447878787942dfd86ba0d" class="zeromodal-container llq tsk" id="tsk" style="z-index: 10002; width: 1100px; height: 500px; left: 50%; top: 200px; position: absolute; margin: 0px 0px 0px -550px; display: none;">
+    <div zero-unique-top="bd7d5517ce6447878787942dfd86ba0d" class="zeromodal-top" style="cursor: move;"></div>
+    <div zeromodal-unqiue-header="bd7d5517ce6447878787942dfd86ba0d" class="zeromodal-header" style="border-bottom: none;">
+        <div title="关闭" zero-close-unique="bd7d5517ce6447878787942dfd86ba0d" class="zeromodal-close"><i class="webicon-g_close" id="closebtn"></i></div> <span class="modal-title"></span> </div>
+    <div zero-unique-body="bd7d5517ce6447878787942dfd86ba0d" class="zeromodal-body zeromodal-overflow-y" style="height: 450px;">
+
+        <div class="jg">
+            <img src="/res/app/wlxt/img/jg.png" alt="" width="72" height="67">
+            <div class="item">
+                <p id="jgMessage"> 系统不支持您当前使用的浏览器，系统功能可能无法正常使用！</p>
+                <p class="last"> 请您使用下列浏览器访问本系统。</p>
+            </div>
+        </div>
+        <div class="llq-tb">
+            <div class="td">
+                <img src="/res/app/wlxt/img/Chromeicont.png" alt="">
+                <p class="name">Chrome</p>
+                <p class="browser_ic"><i class="webicon-Windows"></i><i class="webicon-mac"></i></p>
+                <a href="" class="loadbtn" id="chrome">下载</a>
+            </div>
+            <div class="td">
+                <img src="/res/app/wlxt/img/firefoxicon.png" alt="">
+                <p class="name">Firefox</p>
+                <p class="browser_ic"><i class="webicon-Windows"></i><i class="webicon-mac"></i></p>
+                <a href="" class="loadbtn" id="firefox">下载</a>
+            </div>
+            <div class="td">
+                <img src="/res/app/wlxt/img/safariicon.png" alt="">
+                <p class="name">Safari</p>
+                <p class="browser_ic"><i class="webicon-mac"></i></p>
+                <!--  <a href="" class="loadbtn">下载</a> -->
+                <p href="" class="loadbtn">系统自带</p>
+            </div>
+            <div class="td">
+                <img src="/res/app/wlxt/img/edgeicon.png" alt="">
+                <p class="name">Edge</p>
+                <p class="browser_ic"><i class="webicon-Windows"></i></p>
+                <!--  <a href="" class="loadbtn">下载</a> -->
+                <p href="" class="loadbtn">系统自带</p>
+            </div>
+            <div class="td">
+                <img src="/res/app/wlxt/img/ieicon.png" alt="">
+                <p class="name">IE11</p>
+                <p class="browser_ic"><i class="webicon-Windows"></i></p>
+                <p href="" class="loadbtn">系统自带</p>
+            </div>
+            <div class="td">
+                <img src="/res/app/wlxt/img/ieicon.png" alt="">
+                <p class="name">IE10</p>
+                <p class="browser_ic"><i class="webicon-Windows"></i></p>
+                <a href="" id="ie10" class="loadbtn">下载</a>
+                <p href="" id="ie10Mac" class="loadbtn">使用Windows下载</p>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    var showTs = function() {
+        document.getElementById('tsgrey').style.display="block";
+        document.getElementById('tsk').style.display="block";
+    };
+    var hideTs = function() {
+        document.getElementById('tsgrey').style.display="none";
+        document.getElementById('tsk').style.display="none";
+    };
+
+    function BrowserType()
+    {
+        var userAgent = navigator.userAgent; //取得浏览器的userAgent字符串
+        var isOpera = userAgent.indexOf("Opera") > -1; //判断是否Opera浏览器
+        var isFF = userAgent.indexOf("Firefox") > -1; //判断是否Firefox浏览器
+        var isSafari = userAgent.indexOf("Safari") > -1 && userAgent.indexOf("Chrome") == -1&&!(userAgent.indexOf("Maxthon")>-1); //判断是否Safari浏览器
+        var isChrome = userAgent.indexOf("Chrome") > -1 && userAgent.indexOf("Safari") > -1&&!(userAgent.indexOf("Maxthon")>-1)&&!isEdge; //判断Chrome浏览器
+        var isIE = userAgent.indexOf("compatible") > -1 && userAgent.indexOf("MSIE") > -1; //判断是否IE<11浏览器
+        var isEdge = userAgent.indexOf("Edge") > -1 && !isIE; //判断是否IE的Edge浏览器
+        var isIE11 = userAgent.indexOf('Trident') > -1 && userAgent.indexOf("rv:11.0") > -1;
+        if(isIE) {
+            var reIE = new RegExp("MSIE (\\d+\\.\\d+);");
+            reIE.test(userAgent);
+            var fIEVersion = parseFloat(RegExp["$1"]);
+            if(fIEVersion == 7) {
+                return 7;
+            } else if(fIEVersion == 8) {
+                return 8;
+            } else if(fIEVersion == 9) {
+                return 9;
+            } else if(fIEVersion == 10) {
+                return "IE10";
+            } else {
+                return 6;//IE版本<=7
+            }
+        } else if(isEdge) {
+            return 'Edge';//edge
+        } else if(isIE11) {
+            return "IE11"; //IE11
+        }
+
+        if (isFF) { return "Firefox";}
+        if (isOpera) { return "Opera";}
+        if (isSafari) { return "Safari";}
+        if (isChrome) { return "Chrome";}
+        if (isEdge) { return "Edge";}
+    }//myBrowser() end
+
+
+
+
+
+    var browserFilter = ["Chrome","Firefox","Safari","Edge","IE11","IE10"];
+    function checkIfCurrentBrowserInBrowserFilter() {
+        var currentBrowserType = BrowserType();
+        //alert(currentBrowserType);
+        var flag = false;
+        for(var i=0;i<browserFilter.length;i++){
+            if(browserFilter[i]==currentBrowserType){
+                flag = true;
+                break;
+            }
+        }
+        if(!flag){
+            setDownLoadHref();
+            showTs();
+            document.getElementById("closebtn").onclick=function(){
+                hideTs();
+            }
+        }else{
+            hideTs();
+        }
+
+    }
+
+    checkIfCurrentBrowserInBrowserFilter();
+
+    function getSysBit(){
+        var x  = navigator.userAgent.match(/x86_64|Win64|WOW64/) ||navigator.cpuClass === 'x64' ? 'x64' : 'x86';
+        return x;
+    }
+
+    /**
+     * 获取系统类型
+     * @return {'Mac' or 'Win' or 'Linux'}
+     */
+    function getSysType(){
+        var os = navigator.platform.match(/(Win|Mac|Linux)/);//系统
+        var x = os && os[1];
+        return x;
+    }
+    function setDownLoadHref() {
+
+        if(getSysType()=="Mac"){
+            document.getElementById("chrome").href= "https://cloud.tsinghua.edu.cn/d/6275018c12d849bfb040/files/?p=/chrome-mac.dmg&dl=1";
+            document.getElementById("firefox").href = "https://cloud.tsinghua.edu.cn/d/6275018c12d849bfb040/files/?p=/Firefox-mac.dmg&dl=1" ;
+            document.getElementById("ie10Mac").style.display="inline";
+            document.getElementById("ie10").style.display="none";
+        }
+         if(getSysType()=="Win"){
+            if(getSysBit()=="x64"){
+                document.getElementById("chrome").href = "https://cloud.tsinghua.edu.cn/d/6275018c12d849bfb040/files/?p=/chrome64_stable_windows_installer.exe&dl=1";
+                document.getElementById("firefox").href = "https://cloud.tsinghua.edu.cn/d/6275018c12d849bfb040/files/?p=/Firefox-full-latest.exe&dl=1";
+                document.getElementById("ie10").href = "https://cloud.tsinghua.edu.cn/d/6275018c12d849bfb040/files/?p=/IE10-Windows7-x64-en-us.exe&dl=1";
+                document.getElementById("ie10Mac").style.display="none";
+            }
+
+            if(getSysBit()=="x86"){
+                document.getElementById("chrome").href = "https://cloud.tsinghua.edu.cn/d/6275018c12d849bfb040/files/?p=/Google_Chrome_%2832bit%29_v55.0.2883.87.exe&dl=1";
+                document.getElementById("firefox").href = "https://cloud.tsinghua.edu.cn/d/6275018c12d849bfb040/files/?p=/Firefox-full-latest.exe&dl=1";
+                document.getElementById("ie10").href = "https://cloud.tsinghua.edu.cn/d/6275018c12d849bfb040/files/?p=/IE10-Windows7-x86-en-us.exe&dl=1";
+                document.getElementById("ie10Mac").style.display="none";
+            }
+        }
+    }
+
+$(function () {
+    $("#downloadBrowser").click(function () {
+        scrollTo(0,0);
+        $("#jgMessage").css("display","none");
+        setDownLoadHref();
+        showTs();
+        document.getElementById("closebtn").onclick=function(){
+            hideTs();
+        }
+    });
+});
+
+
+</script>
+<script type="text/javascript">
+$(function(){
+var EMAIL = "tangxr23@mails.tsinghua.edu.cn"
+var TS = ""
+if(EMAIL == "" || EMAIL == null){
+	var TS = "您尚未设置常用邮箱，网络学堂无法给您发送自动邮件提醒，也无法在您发送的邮件中告知对方您的邮箱地址.<br/><a href='http://zhjw.cic.tsinghua.edu.cn/js.jsJbxxb.do?m=jsgrxx&viewType=edit' style='color:#1392f1'>去info设置邮箱</a>（注：在info设置后，24小时后邮箱地址会同步到网络学堂。之后，您可以设置自动提醒邮件选项）."
+// 	var TS = "您当前设置的邮箱为："+EMAIL+"，<br/>如需修改，请<a href='http://zhjw.cic.tsinghua.edu.cn/js.jsJbxxb.do?m=jsgrxx&viewType=edit' style='color:#1392f1'>到info设置邮箱</a> （注：在info设置后，24小时后邮箱地址会同步到网络学堂）"
+}else{
+// 	var TS = "您尚未设置常用邮箱，网络学堂无法给您发送自动邮件提醒，也无法在发送给学生的提醒中告知学生您的邮箱地址。<br/><a href='http://zhjw.cic.tsinghua.edu.cn/js.jsJbxxb.do?m=jsgrxx&viewType=edit' style='color:#1392f1'>去info设置邮箱</a> （注：在info设置后，24小时后邮箱地址会同步到网络学堂）"
+	var TS = "您当前设置的邮箱为："+EMAIL+"，<br/>如需修改<a href='http://zhjw.cic.tsinghua.edu.cn/js.jsJbxxb.do?m=jsgrxx&viewType=edit' style='color:#1392f1'>去info设置邮箱</a> （注：在info设置后，24小时后邮箱地址会同步到网络学堂。之后，您可以设置自动提醒邮件选项）."
+}
+	$("#setting").delegate('#stmail', 'click', function(event) {
+	    zeroModal.show({
+	                title: '设置邮箱',
+	                content:TS,
+	                width: '600px',
+	                height: '217px',
+	                ok: false,
+	                overlay: true,
+	                cancel: false,
+	                cancelTitle: "取消",
+	                css:'remindmail',
+	});
+	    });
+
+	$("#setting").delegate('#stlxfs', 'click', function(event) {
+		zeroModal.show({
+		   title: '设置个人联系方式',
+          url: '/f/wlxt/lxfs/js_lxfs/beforeEdit',
+          width: '600px',
+         height: '360px',
+         ok: true,
+         overlay: true,
+         cancel: true,
+         okFn: function(opt) {
+             if(!$("#tagId").valid()){
+	                return false ;
+	            }
+         	var editUrl =  "/b/wlxt/lxfs/js_lxfs/edit";
+				MyApp.submit(editUrl, $("#tagId"), function(data) {
+					if(data.result == 'success'){
+						Modal({
+							type : "success",
+							content : data.msg,
+						});
+					}
+				});
+             return true;
+         }
+
+     });
+	   });
+	$(".gogrlxfs").click(function() {
+
+		zeroModal.show({
+			   title: '设置个人联系方式',
+	          url: '/f/wlxt/lxfs/js_lxfs/beforeEdit',
+	          width: '600px',
+	         height: '360px',
+	         ok: true,
+	         overlay: true,
+	         cancel: true,
+	         okFn: function(opt) {
+	             console.log(opt);
+	             if(!$("#tagId").valid()){
+		                return false ;
+		            }
+	         	var editUrl =  "/b/wlxt/lxfs/js_lxfs/edit";
+					MyApp.submit(editUrl, $("#tagId"), function(data) {
+						if(data.result == 'success'){
+							Modal({
+								type : "success",
+								content : data.msg,
+							});
+							location.reload();
+						}
+					});
+	             return true;
+	         }
+
+	     });
+
+	})
+	 /*$("#setFont").click(function(event) {
+         if ($(".show-hide").hasClass('active')) {
+             $(".show-hide").removeClass('active');
+             $(this).removeClass('active');
+             $("body").removeClass("bigger");
+             deleteCookie("wlxt|nav_font");
+         } else {
+             $(".show-hide").addClass('active');
+             $(this).addClass('active');
+           	 $("body").addClass("bigger");
+           	setCookie("wlxt|nav_font", "bigger", 15);
+         }
+
+     });*/
+
+
+	 //设置邮件提醒
+	 $("#setting").hover(function() {
+	        /* Stuff to do when the mouse enters the element */
+
+	        $("#setting").append('<div id="dw"></div>');
+	        //debugger;
+	        var mytabhtml = template('settings_tip', {});
+	        $("#dw").html(mytabhtml);
+            if(getCookie("wlxt|nav_font")&&getCookie("wlxt|nav_font")!=" "){
+                $("#slideThree").addClass('yes');
+                $("#slideThree").children('input').prop('checked', 'checked');
+            }
+	    }, function() {
+	   //debugger;
+	        /* Stuff to do when the mouse leaves the element */
+	        $("#dw").remove('');
+
+	    }).delegate('#mail', 'click', function(event) {
+	        zeroModal.show({
+	            title: '设置自动提醒邮件',
+	            url: '/f/wlxt/setting/yh_csb/teacher/beforeEdit?id=2023310938',
+	            width: '600px',
+	            height: '360px',
+	            ok: true,
+	            overlay: true,
+	            cancel: true,
+	            cancelTitle: "取消",
+	            okFn: function(opt) {
+	                console.log(opt);
+	                $.ajax({
+	        			url:$("#settingEditForm").attr("action"),
+	        			method :  "POST",
+	        			dataType:"json",
+	        			data : JSON.stringify($("#settingEditForm").serializeArray()),
+	        			contentType:"application/json",
+	        			success:function(r){
+
+	        			}
+	        		  });
+
+	                return true;
+	            }
+
+	        });
+	    }).delegate('#slideThree', 'click', function(event) {
+            if ($(this).hasClass('yes')) {  //小字体
+                $(this).removeClass('yes');
+                $(this).children('input').prop('checked', '');
+                $("body").removeClass("bigger");
+                deleteCookie("wlxt|nav_font");
+            } else {
+                $(this).addClass('yes');
+                $(this).children('input').prop('checked', 'checked');
+                $("body").addClass("bigger");
+               	setCookie("wlxt|nav_font", "bigger", 15);
+            }
+        });
+});
+function switchTo(lang){
+    /*$.ajaxSetup({
+        async : false
+    });
+    $.get("/f/wlxt/common/language?websiteShowLanguage=" + lang,
+        function(data){ }
+    );*/
+    $.ajax({
+        type: "POST",
+        url: "/f/wlxt/common/language?websiteShowLanguage=" + lang,
+        async:false,
+        success: function(data)
+        {
+
+        }
+    });
+
+
+		window.location.href = window.location.href;
+}
+
+
+//退出
+function beforeLogout(){
+
+	var info='您将要退出网络学堂';//'您将要退出网络学堂';
+	MyApp.showConfirm(info,function(){
+		 MyApp.post("/f/j_spring_security_logout",function () {
+	            	window.location.href = "/";
+
+	        });
+
+	});
+
+}
+
+var editoron=false;
+
+var jsAppVersion = 855;
+</script>
+<script type="text/javascript" src="/res/app/wlxt/js/plugin/md5/md5.js?v=855"></script>
+ <script type="text/javascript" src="/res/app/wlxt/js/teacher/courseInsideSearch.js?v=855"></script>
+<script type="text/javascript">
+//课内搜索的搜索历史，完善搜索历史归档，具体到某用户搜索的历史，防止一个浏览器多账号登陆，串搜索记录；
+
+var userid =  $("#userid").val();
+  userid_md5 = $.md5(userid);
+	 var searchvalue = getCookie(userid_md5);
+	 $(function(){
+	    $("#searchcourse").val(searchvalue);
+	 });
+
+</script>
+
+
+<div class="content clearfix CN">
+    
+
+
+
+
+
+<style>
+.tit #wlxt_index_course {
+	padding-top: 8px;
+	background: #f2f6f9;
+	height: 56px;
+	border-left: 4px solid #f2f6f9;
+}
+.kc1{
+	display:none;
+}
+.icon-kechengwenjuan{padding-left: 0!important;font-size: 25px!important;margin-left: -3px}
+.icon-kechengwenjuan:before {
+  content: "\e69b";
+}
+.tongjiic{width: 23px;margin-left: -1px;}
+
+</style>
+ <input value="2026-2027-1152229508" type="hidden" id="wlkcidbyleft">  
+  <link rel="stylesheet" type="text/css" href="/res/app/wlxt/caifonts/iconfont.css?v=855">
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/myfonts/fonticon.css?v=855">
+<link rel="stylesheet" type="text/css" href="/res/app/wlxt/font_new/iconfont.css?v=855">
+<div class="fl w navlef" style="height:990px;">
+	<ul class="tit" id="mrhere">
+		<!-- <li class="search"><i class="webicon-search" style="" id="searchicon"></i>
+             <input type="text" name=""  class="dataTable-search" sname="bt" id="searchcourse" placeholder="课内搜索" value="">
+         </li> -->
+         
+         
+         
+         
+         
+         
+         
+         
+         
+		
+			
+				<a href="/f/wlxt/index/course/teacher/course?wlkcid=2026-2027-1152229508" id="wlxt_index_course" class=""><i class="fa webicon-kcsy" title="课程首页"></i> 
+					<span>课程首页</span></a>
+								<div class="qiehuan">
+						<div class="changec" style="" id="changec" title="切换课程"><i class="webicon-nth"></i></div>
+ 						<ul class="droppanel" id="kc">
+<!--  						教师角色 -->
+							
+<!--  						学生角色 -->
+						
+						
+ 							 
+								<li><a href="/f/wlxt/index/course/student/">本学期课程仪表板</a></li><a href="/f/wlxt/index/course/student/">
+							  
+ 							   
+							 
+
+ 								
+								
+ 									</a><li class="kc1"><a href="/f/wlxt/index/course/student/"></a><a href="/f/wlxt/index/course/student/course?wlkcid=2026-2027-1152230219">职业能力拓展训练(82070011-2)</a></li>
+ 								
+ 							
+ 						
+ 							
+ 								<p class="title">助教课程</p>
+ 								
+
+ 									
+ 									<li class="kc1"><a href="/f/wlxt/index/course/teacher/course?wlkcid=2026-2027-1152229508">人工智能赋能的数字集成电路设计(80260391-0)</a></li>
+ 									
+ 									
+ 								
+							  
+ 							
+ 							
+ 						</ul> 
+ 				</div>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+				<a href="/f/wlxt/kcgg/wlkc_ggb/teacher/beforePageListJs?wlkcid=2026-2027-1152229508&amp;sfgk=0" id="wlxt_kcgg_wlkc_ggb"><i class="fa webicon-kcgg" title="课程公告"></i> 
+						<span>课程公告</span></a>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+				<a href="/f/wlxt/kc/v_kcxx_jskcxx/teacher/beforeJskcxx?wlkcid=2026-2027-1152229508&amp;sfgk=0" id="wlxt_kc_v_kcxx_jskcxx"><i class="fa webicon-kcxx" title="课程信息"></i> 
+					<span>课程信息</span></a>
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+				<a href="/f/wlxt/kj/wlkc_kjxxb/teacher/beforePageList?wlkcid=2026-2027-1152229508&amp;sfgk=0" id="wlxt_kj_wlkc_kjxxb"><i class="fa webicon-kcwj" title="课程文件"></i>
+					<span>课程文件</span></a>
+			
+			
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+				<a href="/f/wlxt/kczy/zy/teacher/beforePageList?wlkcid=2026-2027-1152229508" id="wlxt_kczy_zy" class="select"><i class="fa webicon-kczy" title="课程作业"></i>
+					<span>课程作业</span></a>
+			
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+				<a href="/f/wlxt/bbs/bbs_tltb/teacher/beforePageTlList?wlkcid=2026-2027-1152229508" id="wlxt_bbs_bbs_tltb"><i class="fa webicon-kctl" title="课程讨论"></i>
+					<span>课程讨论</span></a>
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+			
+				<a href="/f/wlxt/bbs/bbs_kcdy/teacher/beforePageDyList?wlkcid=2026-2027-1152229508" id="wlxt_bbs_bbs_kcdy"><i class="fa webicon-kcdy" title="课程答疑"></i>
+					<span>课程答疑</span></a>
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				<a href="/f/wlxt/kcwj/wlkc_wjb/teacher/beforePageList_wks?wlkcid=2026-2027-1152229508" id="wlxt_kcwj_wlkc_wjb"><i class="icon iconfont icon-kechengwenjuan" title="课程问卷"></i>
+					<span>课程问卷</span></a>
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				<a href="/f/wlxt/jxbj/wlkc_jxbjb/teacher/beforePageList?wlkcid=2026-2027-1152229508" id="wlxt_jxbj_wlkc_jxbjb"><i class="fa webicon-jxbj" title="教学笔记"></i>
+					<span>教学笔记</span></a>
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				<a href="/f/wlxt/kycj/teacher/index?wlkcid=2026-2027-1152229508" id="wlxt_kycj"><i class="fa webicon-kccj" title="作业成绩"></i>
+					<span>作业成绩</span></a>
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				<a href="/f/wlxt/mail/yj_yjxxb/teacher/beforePageList?wlkcid=2026-2027-1152229508" id="wlxt_mail_yj_yjxxb"><i class="fa webicon-kcyj" title="课程邮件"></i>
+					<span>课程邮件</span></a>
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+				<a href="/f/wlxt/zxkt/wlkc_zxktb/beforePageList?wlkcid=2026-2027-1152229508" id="wlxt_zxkt_wl" style=""><i class="icon iconfont iconkb" title="ketangzaixian"></i>
+					<span style="">在线课表<!-- 在线课表 --></span></a>
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		 	
+
+
+			
+			
+			
+		
+	</ul>
+	<p class="morebtn in" id="morebtn">
+		<span style="line-height:20px;">更多功能<!--更多功能--></span><i class="webicon-down"></i><i class="webicon-up"></i>
+	</p>
+	<ul class="tit more" id="wdhere">
+	
+		
+			
+				<a href="/f/wlxt/qz/v_wlkc_qzcyb/xsxx/teacher/beforePageXsList?wlkcid=2026-2027-1152229508" id="wlxt_qz_v_wlkc_qzcyb_xsxx"><i class="fa webicon-xsxx" title="学生信息"></i>
+					<span>学生信息</span></a>
+			
+			
+			
+			
+			
+			
+			
+		
+			
+			
+				<a href="/f/wlxt/qz/v_wlkc_qzcyb/teacher/beforePageList?wlkcid=2026-2027-1152229508" id="wlxt_qz_v_wlkc_qzcyb"><i class="fa webicon-xsfzsz" title="学生分组设置"></i>
+					<span>学生分组设置</span></a>
+			
+			
+			
+			
+			
+			
+		
+			
+			
+			
+				<a href="/f/wlxt/xt/wlkc_mkpzb/teacher/beforePageListXsjmsz?wlkcid=2026-2027-1152229508" id="wlxt_xt_wlkc_mkpzb"><i class="fa webicon-kcqxsz" title="学生界面设置"></i>
+					<span>学生界面设置</span></a>
+			
+			
+			
+			
+			
+		
+		
+	</ul>
+	<div id="shrinkbtn" class="" style="position: relative;">
+		<i class="webicon-menuleft"></i>
+		<i class="webicon-menuright"></i>
+	</div>
+</div>
+<style>
+#shrinkbtn {text-align:center;
+	position:relative;
+	margin-top:13px;
+	height:12px;
+	border-bottom:1px solid #eaeaea;
+	margin-left:20px;margin-right:20px;
+}
+
+#shrinkbtn .icon {
+	background: url(../../../../../res/app/wlxt/img/shrink_cover.png)
+		no-repeat;
+	width: 20px;
+	height: 20px;
+	display: inline-block;
+	cursor:pointer;
+
+}
+
+/* #shrinkbtn:hover {opacity:0.8; */
+
+#shrinkbtn:hover {opacity:0.8;
+
+}
+
+
+.navlef.mini a>span {
+	display: none;
+}
+
+.content .navlef.mini {
+	width: 70px;
+}
+
+.navlef.mini .morebtn>span {
+	display: none;
+}
+
+.navlef.mini .morebtn .fa {
+	margin-right: 5px;
+}
+
+.navlef.mini #shrinkbtn .icon {
+	background-image: url(../../../../../res/app/wlxt/img/shrink_up.png)
+}
+
+/* .mini .search input {
+	display: none;
+}
+
+.mini .search .webicon-search {
+	display: block;
+} */
+
+.search.up {
+	width: 220px;
+	z-index: 99;
+	position: relative;
+}
+
+/* .search.up .webicon-search {
+	display: none;
+} */
+
+.search.up input {
+	display: block;
+}
+
+.mini .search>i {
+	font-size: 24px;
+}
+
+.mini .search {
+	text-align: center;
+}
+
+.rtcon.mini {
+	padding-left: 90px;
+}
+
+.mini p.morebtn [class^="webicon-"] {
+	margin-left: 2px;
+	float:none;
+}
+
+.mini .fl .item {
+	width: 790px;
+}
+
+#morebtn {
+	background: #f2f2f2;
+}
+
+   .navlef .tit{position:relative;}
+  .changec .webicon-nth{font-size:22px;color:#000;line-height:2;cursor:pointer;padding:10px;padding-top:5px;  }
+  .changec .webicon-nth:hover{color:#1392f1;}
+  .changec{float:left}
+  .changec.active .webicon-nth{background:#fff;position:relative;z-index:9;box-shadow:0 -3px 5px  rgba(0,0,0,0.2);border-bottom-left-radius:0;border-bottom-right-radius:0; border-radius:3px;padding-bottom:18px;}
+   .droppanel{position:absolute;top:48px;line-height:1;background:#fff;box-shadow:0 0 10px 0 rgba(0,0,0,0.2);z-index:8;display:none;margin-top: 4px;padding-top:8px;padding-bottom:8px;padding-left:10px;padding-right:10px;user-select:none;}
+   .droppanel li{padding:7px 0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;color:#444;font-size:14px;cursor:pointer;}
+   .droppanel .title{padding:8px 0;font-size:14px;color:#1392f1;border-bottom:1px solid #eee;padding-bottom:7px;text-indent: 0;}
+  .changec.active +.droppanel{display:block;}
+   .droppanel li a:hover{color:#1392f1;}
+   .droppanel li:hover{color:#1392f1;}
+    .qiehuan{position:absolute;top:5px;right:6px;}
+   .droppanel li a{color:#485a6a;}
+  .changec.active{position:relative;z-index:9;}
+
+
+</style>
+<script>
+
+$(function() {
+
+	$("#changec").click(function(event) {debugger;
+		/* Act on the event */
+		if($(this).hasClass('active')){
+			$(this).removeClass('active');
+
+		}else{
+			$(this).addClass('active');
+
+		}
+
+
+		$(this).next().find("li").removeClass("kc1");
+
+	});
+
+
+
+
+
+    $("#morebtn").click(function(event) {
+        var parentClass = $(this).attr('class');
+        if (parentClass == "morebtn") {
+            $(this).addClass('in');
+            setCookie("wlxt|nav_left", "up", 15)
+            $("#wdhere").show();
+        } else {
+            $(this).removeClass('in');
+            deleteCookie("wlxt|nav_left");
+            $("#wdhere").hide();
+
+        }
+    });
+
+    $(document).click(function(event) {
+
+    	   if($(event.target).hasClass('webicon-nth')){
+    	    return;
+    	   }
+    	   if($('#kc').css('display')=="block" && $('#changec').hasClass('active')){
+    	    	$('#changec').trigger('click');
+    	   }
+
+    })
+
+ $("#shrinkbtn").on('click', '', function(event) {
+        if ($(this).attr('class') == "") {
+            $(this).addClass("cover");
+            $(".navlef").addClass("mini");
+            $(".rtcon").addClass("mini");
+            setCookie("wlxt|nav_cover", "cover", 15)
+        } else {
+            $(this).removeClass("cover");
+            $(".navlef").removeClass("mini");
+            $(".rtcon").removeClass("mini");
+            deleteCookie("wlxt|nav_cover");
+        }
+    });
+
+});
+
+
+
+
+</script>
+
+
+  <!--     <script type="text/javascript">
+
+//     $(document).ready(function() {
+//     		var hostUrl = window.location.host;
+//     		var httpUrl = window.location.protocol+"//";
+//     		var localUrl = window.location.href;
+//     		var start = hostUrl.length+httpUrl.length+3
+//     		var end = localUrl.lastIndexOf("/")-8;
+//     		var testUrl = localUrl.substring(start,end);
+//     		var thisUrl = localUrl.substring(start,end).replace(/\//g,"_");
+//     		var strurl = thisUrl.split("_");
+//     		var i=0;
+//     		var idurl = "#";
+//     		while (i<strurl.length){
+//     			idurl = idurl+strurl[i]+"_";
+//     			i++;
+//     		}
+//     		alert(idurl.substring(0,idurl.length-1));
+//     		$(idurl.substring(0,idurl.length-1)).addClass("select");
+
+//     });
+  </script> -->
+
+    <div class="rtcon clearfix">
+        <div id="content" class="content clearfix">
+            <div class=" course"><span class="overflow" title="人工智能赋能的数字集成电路设计（80260391-0）">人工智能赋能的数字集成电路设计（80260391-0）</span>
+                <div class="search rt" id="searchtab">
+                    <input type="text" name="" class="dataTable-search" sname="bt" id="searchcourse" placeholder="课内搜索" value="">
+                    <a class="btn" href="javascript:void(0);"><i class="webicon-search"></i>搜索</a>
+                </div>
+            </div>
+
+            <div class="fl course-w " style="">
+                <div class="notice">
+                    <div class="crumb clearfix">
+                        <a href="/f/wlxt/kczy/zy/teacher/beforePageList?wlkcid=2026-2027-1152229508">课程作业</a>
+                        
+                    </div>
+
+                </div>
+                <div class="detail">
+                    <div class="detail-title">课程大作业（实验要求、代码与报告提交要求）</div>
+                    <!--作业说明-->
+                    <div class="list clearfix">
+                        <div class="left">作业题目：</div>
+                        <div class="right">
+                            <span>课程大作业（实验要求、代码与报告提交要求）</span>
+                        </div>
+                    </div>
+                    <div class="list calendar clearfix">
+                        <div class="fl left" style="margin-top: 3px;">作业说明：</div>
+                        <div class="fl right">
+                            <div class="c55" id="zysm" style="overflow-y:auto; overflow-x:auto; max-height:300px;"><p>大家需要：</p> 
+  <p>- 按照下面压缩包中的“环境准备.md” 自行搭建实验环境</p> 
+  <p>- 阅读"teaching.md"了解实验内容</p> 
+  <p>- 进行实验，填写作业提交要求与报告模板.docx文件</p> 
+  <p>- 提交报告与实验代码（代码可以直接贴github链接或者直接压缩打包提交网络学堂）</p> 
+  <p>- 因为教务出分要求，需要在第九周内完成打分，所以截止日期初定11月12日</p> 
+  <p> </p> 
+  <p> </p></div>
+                        </div>
+                    </div>
+                    <div class="list fujian show-hide clearfix">
+                        <div class="left fl">作业附件：</div>
+                        <div class="right">
+                            
+                                <div class="wdhere zip" id="attachment">
+                                    <div class="fl bg-img"></div>
+                                    <div class="txt fl">
+                                        <!-- <a href="">会议系统管理.doc</a> -->
+                                        <a href="/f/wlxt/kczy/zy/teacher/download?wlkcid=2026-2027-1152229508&amp;wjid=2023310938_ZY_179308444279721dfd5660-7a5b-443b-874c-b737ffd1d3a8"><span id="wjmc">THU_AI_EDA_2026.zip</span></a>
+                                    </div>
+                                </div>
+                            
+                        </div>
+                    </div>
+                    <div class="list show-hide clearfix">
+                        <div class="left">发布对象：</div>
+                        <div class="right">
+                                <span>
+                                
+	      	   					
+                                    全体学生-全体
+                                
+                                </span>
+                        </div>
+                    </div>
+                    <div class="list show-hide clearfix">
+                        <div class="left">提交方式：</div>
+                        <div class="right">
+                                <span>
+                                
+	      	   					
+                                    网络学堂
+                                
+                                </span>
+                        </div>
+                    </div>
+                    <div class="list show-hide clearfix">
+                        <div class="left">完成方式：</div>
+                        <div class="right">
+                                <span>
+                                
+	      	   					
+                                    个人
+                                
+                                </span>
+                        </div>
+                    </div>
+                    <div class="list show-hide clearfix">
+                        <div class="left">是否必须有附件：</div>
+                        <div class="right">
+                                <span>
+                                    
+                                        是
+                                    
+                                    
+	      	   					 
+                                </span>
+                        </div>
+                    </div>
+                    
+                    <div class="list show-hide clearfix">
+                        <div class="left">生效时间(GMT+8)：</div>
+                        <div class="right">
+                            <span>2026-10-27 14:55</span>
+                        </div>
+                    </div>
+                    <div class="list show-hide clearfix">
+                        <div class="left">截止时间(GMT+8)：</div>
+                        <div class="right">
+                            <span>2026-11-12 23:59</span>
+                        </div>
+                    </div>
+                    <div class="list show-hide clearfix">
+                        <div class="left">补交截止时间(GMT+8)：</div>
+                        <div class="right">
+                            <span></span>
+                        </div>
+                    </div>
+                    <!--线-->
+                    <div class="line">
+                        <a href="javascript:void(0)" id="moreSee" style="text-align: center">
+                            <p class="zhan">查看更多<i class="fa fa-angle-double-down pl-6"></i></p>
+                            <p class="shou">收起<i class="fa fa-angle-double-up pl-6"></i></p>
+                        </a>
+                    </div>
+                    <!--作业说明-->
+                    
+						<!--tabs-->
+						<div class="panel" id="panel">
+							<div class="tabbox clearfix" id="tabbox" style="margin-top: 38px; position: relative;">
+								<ul class="mytabs clearfix">
+									<li class="active licenter" onclick="changeTabDiv(1,this)">已交作业</li>
+									<li class="licenter" onclick="changeTabDiv(2,this)">未交作业</li>
+								</ul>
+								<div class="operate active" style="top: 15px;" id="operate1">
+								<a class="btn" onclick="openSzcjgbsj_button();"><i class="webicon-edit"></i>设置成绩公布时间</a>
+								<!--<a class="btn" onclick="plpgzy();"><i class="webicon-edit"></i>批量设置成绩</a>-->
+									<a class="btn" onclick="openTk();"><i class="webicon-downup"></i>批量上传成绩</a> 
+									<a href="javascript:void(0);" onclick="batchDownload()" class="btn" style="margin-right: 8px;">
+									<i class="webicon-download"></i>批量下载学生作业<!-- 批量下载学生作业 --></a>
+									<a href="javascript:void(0);" class="btn" onclick="batchDownloadpyfj();"><i class="webicon-download"></i>批量下载已批改作业 <!-- 批量下载已批改作业 --></a>
+								</div>
+
+								<div class="operate" id="operate2" style="top: 15px;">
+									<a class="btn" onclick="openSzbjzysj_button()"><i class="webicon-edit"></i>设置作业补交时间<!-- 设置补交作业时间 --><!-- 设置补交作业时间 --></a>
+									<a class="btn" onclick="batchUpdate()"><i class="fa fa-exchange"></i>批量设为已交</a>
+								</div>
+							</div>
+							<div id="tabdiv1" class="tabdiv active">
+								<div id="done_wrapper" class="dataTables_wrapper no-footer"><table id="done" style="width: 100%" class="dataTable no-footer" role="grid" aria-describedby="done_info"><thead><tr role="row"><th style="width: 20px;" class="sorting_disabled" rowspan="1" colspan="1" aria-label=""><input type="checkbox" class="head-checkbox"></th><th class="hidden-480 sorting" tabindex="0" aria-controls="done" rowspan="1" colspan="1" aria-label="分组: 以升序排列此列" style="width: 46px;">分组</th><th class="hidden-480 sorting_asc" tabindex="0" aria-controls="done" rowspan="1" colspan="1" aria-sort="ascending" aria-label="学号: 以降序排列此列" style="width: 94px;">学号</th><th class="hidden-480 sorting" tabindex="0" aria-controls="done" rowspan="1" colspan="1" aria-label="姓名: 以升序排列此列" style="width: 60px;">姓名</th><th class="hidden-480 sorting_disabled" rowspan="1" colspan="1" aria-label="院系" style="width: 50px;">院系</th><th class="hidden-480 sorting_disabled" rowspan="1" colspan="1" aria-label="班级" style="width: 50px;">班级</th><th class="hidden-480 sorting" tabindex="0" aria-controls="done" rowspan="1" colspan="1" aria-label="下载时间: 以升序排列此列" style="width: 90px;">下载时间</th><th class="hidden-480 sorting_disabled" rowspan="1" colspan="1" aria-label="上交人" style="width: 53px;">上交人</th><th class="hidden-480 sorting" tabindex="0" aria-controls="done" rowspan="1" colspan="1" aria-label="附件: 以升序排列此列" style="width: 52px;">附件</th><th class="hidden-480 sorting" tabindex="0" aria-controls="done" rowspan="1" colspan="1" aria-label="上交时间: 以升序排列此列" style="width: 90px;">上交时间</th><th class="hidden-480 sorting" tabindex="0" aria-controls="done" rowspan="1" colspan="1" aria-label="状态: 以升序排列此列" style="width: 62px;">状态</th><th class="hidden-480 sorting" tabindex="0" aria-controls="done" rowspan="1" colspan="1" aria-label="成绩: 以升序排列此列" style="width: 48px;">成绩</th><th class="hidden-480 sorting" tabindex="0" aria-controls="done" rowspan="1" colspan="1" aria-label="批阅老师: 以升序排列此列" style="width: 60px;">批阅老师</th><th class="manual sorting_disabled" rowspan="1" colspan="1" aria-label="操作" style="width: auto;">操作</th></tr></thead><tbody><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492d7757"><i></i></label></td><td>全体</td><td class="sorting_1">2022011182</td><td>陈建楠</td><td>电子系</td><td>无31 </td><td>2026-11-11 22:59:29</td><td>2022011182</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2022011182_ZY_1794480654580595bf75ae4-1cf7-4555-8fc4-53a1d7bca814" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 18:50</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492d7757');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492d7757&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7758"><i></i></label></td><td>全体</td><td class="sorting_1">2023010479</td><td>陈曦恺</td><td>电子系</td><td>无31 </td><td>2026-11-05 16:10:02</td><td>2023010479</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2023010479_ZY_17944882034224018af7b48-06a0-4eb0-8c32-2589bc1ca24d" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 20:56</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7758');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7758&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7759"><i></i></label></td><td>全体</td><td class="sorting_1">2023010511</td><td>王睿哲</td><td>电子系</td><td>无32 </td><td>2026-10-27 19:32:46</td><td>2023010511</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2023010511_ZY_179335429115694d8d0e06b-011c-41ec-b2d6-77b4913351d1" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-10-30 17:58</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7759');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7759&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f775a"><i></i></label></td><td>全体</td><td class="sorting_1">2023010599</td><td>周子煦</td><td>电子系</td><td>无35 </td><td></td><td>2023010599</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2023010599_ZY_17931484913275083cd2d4c-085e-47e0-b441-0cd65944003d" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-10-28 08:48</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f775a');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f775a&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f775b"><i></i></label></td><td>全体</td><td class="sorting_1">2023012898</td><td>许田杰</td><td>未央书院</td><td>未央-材31 </td><td>2026-10-28 18:00:17</td><td>2023012898</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2023012898_ZY_179407080046091bd035b90-b95e-4f15-845d-9586629dc325" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-08 01:00</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f775b');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f775b&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f775c"><i></i></label></td><td>全体</td><td class="sorting_1">2023080001</td><td>黄翊愷</td><td>电子系</td><td>无33 </td><td></td><td>2023080001</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2023080001_ZY_179448569267272332bc4bd-a761-482b-930f-1267135f7fa2" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 20:14</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f775c');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f775c&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f775d"><i></i></label></td><td>全体</td><td class="sorting_1">2023080005</td><td>叶展维</td><td>电子系</td><td>无35 </td><td>2026-10-27 21:29:06</td><td>2023080005</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2023080005_ZY_1794487800290219db021a1-35aa-4a0a-812f-7dab455d32f9" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 20:50</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f775d');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f775d&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f775e"><i></i></label></td><td>全体</td><td class="sorting_1">2024011948</td><td>张瑞涵</td><td>致理书院</td><td>致理-数理4 </td><td></td><td>2024011948</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2024011948_ZY_1793711798616311dbfd7d6-ff92-4854-b0af-fc1abce8230a" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-03 21:16</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f775e');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f775e&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f775f"><i></i></label></td><td>全体</td><td class="sorting_1">2025210868</td><td>张晋凡</td><td>集成电路学院</td><td></td><td></td><td>2025210868</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2025210868_ZY_179337416576083357abb47-2b55-42a6-af26-1688ed7039b9" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-10-30 23:29</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f775f');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f775f&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7760"><i></i></label></td><td>全体</td><td class="sorting_1">2025210910</td><td>韩栋钧</td><td>集成电路学院</td><td></td><td></td><td>2025210910</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2025210910_ZY_1793695840430558c1017c3-e21f-4c0c-a2b6-d83edf031edc" style="color:#1392f1"><i class="webicon-appendix"></i></a> <span title="" class="icon iconfont icon-a-bianzu3"></span></td><td>2026-11-03 16:50</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7760');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7760&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7761"><i></i></label></td><td>全体</td><td class="sorting_1">2025311158</td><td>蒋振杨</td><td>物理系</td><td></td><td></td><td>2025311158</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2025311158_ZY_17939624972800762a6108e-2972-4027-831f-bc9f391ecdc1" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-06 18:54</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7761');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7761&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7762"><i></i></label></td><td>全体</td><td class="sorting_1">2025316182</td><td>高康瑜</td><td>集成电路学院</td><td></td><td>2026-11-04 19:43:18</td><td>2025316182</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2025316182_ZY_179446124458149899215a5-3c3b-4b0f-859a-5516e338ca6b" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 13:27</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7762');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7762&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7765"><i></i></label></td><td>全体</td><td class="sorting_1">2026210931</td><td>刘晨阳</td><td>集成电路学院</td><td></td><td></td><td>2026210931</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210931_ZY_17933402119489652bb7f-6cb2-40e8-adda-9d1401788549" style="color:#1392f1"><i class="webicon-appendix"></i></a> <span title="" class="icon iconfont icon-a-bianzu3"></span></td><td>2026-10-30 14:03</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7765');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7765&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7766"><i></i></label></td><td>全体</td><td class="sorting_1">2026210932</td><td>徐安翱</td><td>集成电路学院</td><td></td><td>2026-11-09 23:11:37</td><td>2026210932</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210932_ZY_179423854697052734b4e03-4f78-45f3-a8f6-7e50c6c33dc2" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-09 23:35</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7766');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7766&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7767"><i></i></label></td><td>全体</td><td class="sorting_1">2026210936</td><td>张锐</td><td>集成电路学院</td><td></td><td></td><td>2026210936</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210936_ZY_17944666059891de96f8f8-a915-417d-aacf-51819f206208" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 14:56</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7767');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7767&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7769"><i></i></label></td><td>全体</td><td class="sorting_1">2026210948</td><td>张峰瑞</td><td>集成电路学院</td><td></td><td></td><td>2026210948</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210948_ZY_179377525967549bd60e232-4929-43b9-a29f-915b0f85a9e8" style="color:#1392f1"><i class="webicon-appendix"></i></a> <span title="" class="icon iconfont icon-a-bianzu3"></span></td><td>2026-11-04 14:54</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7769');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7769&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f776a"><i></i></label></td><td>全体</td><td class="sorting_1">2026210952</td><td>李昱霖</td><td>集成电路学院</td><td></td><td></td><td>2026210952</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210952_ZY_179403854242687a9adc004-5b1c-49ab-8875-3bad43c6462c" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-07 16:02</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f776a');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f776a&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f776b"><i></i></label></td><td>全体</td><td class="sorting_1">2026210956</td><td>郭平扬</td><td>集成电路学院</td><td></td><td></td><td>2026210956</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210956_ZY_179396345910788fe8eb34a-51ab-4b73-81ca-579903565b68" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-06 19:10</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f776b');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f776b&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f776c"><i></i></label></td><td>全体</td><td class="sorting_1">2026210959</td><td>左浩楠</td><td>集成电路学院</td><td></td><td></td><td>2026210959</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210959_ZY_179317039541129b096c7d1-09e7-4040-9ce4-9c16a0302482" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-10-28 14:53</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f776c');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f776c&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f776d"><i></i></label></td><td>全体</td><td class="sorting_1">2026210960</td><td>何家镇</td><td>集成电路学院</td><td></td><td>2026-10-28 10:41:45</td><td>2026210960</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210960_ZY_179412416217648b01af437-3d0e-42bc-b703-a296c8e57758" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-08 15:49</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f776d');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f776d&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f776e"><i></i></label></td><td>全体</td><td class="sorting_1">2026210975</td><td>田澳</td><td>集成电路学院</td><td></td><td></td><td>2026210975</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210975_ZY_179448235264599b5627a92-0601-4103-81fc-4b0e46b20c7b" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 19:19</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f776e');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f776e&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f776f"><i></i></label></td><td>全体</td><td class="sorting_1">2026210982</td><td>舒若彤</td><td>集成电路学院</td><td></td><td></td><td>2026210982</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210982_ZY_179449610726000bc91e4ce-304e-43e6-9cf3-b7079111d818" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 23:08</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f776f');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f776f&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7770"><i></i></label></td><td>全体</td><td class="sorting_1">2026210984</td><td>王汝佳</td><td>集成电路学院</td><td></td><td></td><td>2026210984</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210984_ZY_1794477221533850a2c3f28-9b40-4b5d-af43-8f38a662254b" style="color:#1392f1"><i class="webicon-appendix"></i></a> <span title="" class="icon iconfont icon-a-bianzu3"></span></td><td>2026-11-12 17:53</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7770');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7770&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7772"><i></i></label></td><td>全体</td><td class="sorting_1">2026210994</td><td>黄骕</td><td>集成电路学院</td><td></td><td>2026-11-08 10:16:11</td><td>2026210994</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026210994_ZY_179415106775494d04f4325-8f91-460b-9880-04e0cd9a0de2" style="color:#1392f1"><i class="webicon-appendix"></i></a> <span title="" class="icon iconfont icon-a-bianzu3"></span></td><td>2026-11-08 23:17</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7772');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7772&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7773"><i></i></label></td><td>全体</td><td class="sorting_1">2026211000</td><td>赵婉如</td><td>集成电路学院</td><td></td><td></td><td>2026211000</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026211000_ZY_179430759227585deaab3e1-b356-45ef-96c7-c4644cfaf07c" style="color:#1392f1"><i class="webicon-appendix"></i></a> <span title="" class="icon iconfont icon-a-bianzu3"></span></td><td>2026-11-10 18:46</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7773');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7773&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7774"><i></i></label></td><td>全体</td><td class="sorting_1">2026211001</td><td>安泉</td><td>集成电路学院</td><td></td><td></td><td>2026211001</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026211001_ZY_179449911588312943a82e5-ed48-432d-803e-40aae658121c" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 23:58</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7774');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7774&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7775"><i></i></label></td><td>全体</td><td class="sorting_1">2026211002</td><td>何宇坤</td><td>集成电路学院</td><td></td><td>2026-10-28 17:56:37</td><td>2026211002</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026211002_ZY_17941273977565281294905-e3db-4aa8-bb22-11479b0b4758" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-08 16:43</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7775');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7775&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7776"><i></i></label></td><td>全体</td><td class="sorting_1">2026211005</td><td>舒安宁</td><td>集成电路学院</td><td></td><td>2026-11-03 08:03:55</td><td>2026211005</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026211005_ZY_179413926423030de8c1c83-8b9c-43ad-aec3-bc5203e44539" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-08 20:01</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7776');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7776&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7777"><i></i></label></td><td>全体</td><td class="sorting_1">2026211006</td><td>冯俊杰</td><td>集成电路学院</td><td></td><td></td><td>2026211006</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026211006_ZY_179394101160238f34d2e0f-632e-4ad8-8666-7a0f3db22b32" style="color:#1392f1"><i class="webicon-appendix"></i></a> <span title="" class="icon iconfont icon-a-bianzu3"></span></td><td>2026-11-06 12:56</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7777');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7777&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7778"><i></i></label></td><td>全体</td><td class="sorting_1">2026211007</td><td>邢欣</td><td>集成电路学院</td><td></td><td>2026-11-12 13:52:40</td><td>2026211007</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026211007_ZY_1794468373577972ea48be-bf5a-4ab3-bb4a-c052ea9fceb3" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 15:26</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7778');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7778&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7779"><i></i></label></td><td>全体</td><td class="sorting_1">2026310865</td><td>仵赛</td><td>集成电路学院</td><td></td><td>2026-10-31 13:18:45</td><td>2026310865</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026310865_ZY_1793504352105780ce5a448-63d1-49e9-bdf9-c8729f3940a7" style="color:#1392f1"><i class="webicon-appendix"></i></a> <span title="" class="icon iconfont icon-a-bianzu3"></span></td><td>2026-11-01 11:39</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7779');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7779&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f777a"><i></i></label></td><td>全体</td><td class="sorting_1">2026310876</td><td>李行初</td><td>集成电路学院</td><td></td><td>2026-11-10 14:20:45</td><td>2026310876</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026310876_ZY_179449079011772ee6d3d35-a684-48ee-ba13-49bccf18807b" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 21:39</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f777a');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f777a&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f777b"><i></i></label></td><td>全体</td><td class="sorting_1">2026310883</td><td>蒋皓辰</td><td>集成电路学院</td><td></td><td></td><td>2026310883</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026310883_ZY_1794242281100792e5f3fd2-af62-4574-8c97-0feb2f21ab3d" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-10 00:38</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f777b');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f777b&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f777c"><i></i></label></td><td>全体</td><td class="sorting_1">2026310887</td><td>鲁玮媛</td><td>集成电路学院</td><td></td><td>2026-11-03 08:11:09</td><td>2026310887</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026310887_ZY_179448164968285ca021b55-0727-411c-a5c5-900ecf781c68" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 19:07</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f777c');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f777c&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f777d"><i></i></label></td><td>全体</td><td class="sorting_1">2026310889</td><td>薛程瑞</td><td>集成电路学院</td><td></td><td>2026-11-12 08:51:57</td><td>2026310889</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026310889_ZY_179437611720260ff80e57f-bce7-4e5b-949a-37e2a109b759" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-11 13:48</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f777d');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f777d&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f777f"><i></i></label></td><td>全体</td><td class="sorting_1">2026316194</td><td>彭曼琦</td><td>集成电路学院</td><td></td><td></td><td>2026316194</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026316194_ZY_179369897627061e6d6fb4a-7281-431d-b907-1e45632722cb" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-03 17:42</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f777f');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f777f&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7780"><i></i></label></td><td>全体</td><td class="sorting_1">2026316202</td><td>张城烨</td><td>集成电路学院</td><td></td><td>2026-11-12 18:20:43</td><td>2026316202</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026316202_ZY_1794488889430539cbd4788-06a0-4f5b-b6f2-fbbef528e9f5" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 21:08</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7780');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7780&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7781"><i></i></label></td><td>全体</td><td class="sorting_1">2026316204</td><td>赵宸宇</td><td>集成电路学院</td><td></td><td></td><td>2026316204</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026316204_ZY_179386506326512a73dbf61-7fde-4d86-b216-ca59f4bdd7c2" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-05 15:51</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7781');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7781&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7782"><i></i></label></td><td>全体</td><td class="sorting_1">2026316206</td><td>郑珂</td><td>集成电路学院</td><td></td><td>2026-11-09 21:57:17</td><td>2026316206</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026316206_ZY_17944983582953888c5c909-521d-406b-9109-d6c0f09ecba7" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 23:45</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7782');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7782&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7783"><i></i></label></td><td>全体</td><td class="sorting_1">2026490442</td><td>李乾星</td><td>教务处</td><td></td><td></td><td>2026490442</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026490442_ZY_1794459015672983434c984-30b8-484c-a16a-3031315e3158" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 12:50</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7783');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7783&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7784"><i></i></label></td><td>全体</td><td class="sorting_1">2026491190</td><td>孙嘉晨</td><td>教务处</td><td></td><td>2026-11-09 15:19:58</td><td>2026491190</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026491190_ZY_179446662842930ce01aac1-bbbd-4a51-94f4-8f862e7d150c" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 14:57</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7784');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7784&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7785"><i></i></label></td><td>全体</td><td class="sorting_1">2026491191</td><td>张烨</td><td>教务处</td><td></td><td></td><td>2026491191</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026491191_ZY_1794039248627210c0d77b-114c-4447-808b-4b9bed4caa86" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-07 16:14</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7785');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7785&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7786"><i></i></label></td><td>全体</td><td class="sorting_1">2026491192</td><td>潘灵</td><td>教务处</td><td></td><td></td><td>2026491192</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026491192_ZY_17942790612793dcccb0ec-fabc-46d7-a153-32ccdebb936a" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-10 10:51</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7786');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7786&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7787"><i></i></label></td><td>全体</td><td class="sorting_1">2026491194</td><td>任超凡</td><td>教务处</td><td></td><td>2026-11-01 19:23:47</td><td>2026491194</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026491194_ZY_179394839469935244d8cc3-fbd4-46e1-a973-189d4423daa9" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-06 14:59</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7787');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7787&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7788"><i></i></label></td><td>全体</td><td class="sorting_1">2026491197</td><td>杨宏凯</td><td>教务处</td><td></td><td>2026-11-12 13:50:04</td><td>2026491197</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026491197_ZY_1794485980665606b9097dd-f346-4afb-9818-a28f32839a32" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 20:19</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7788');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7788&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c29492f7789"><i></i></label></td><td>全体</td><td class="sorting_1">2026491198</td><td>肖煜昕</td><td>教务处</td><td></td><td>2026-11-02 20:02:59</td><td>2026491198</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026491198_ZY_1793714241509001bf0b9c6-a77f-4b10-87be-35db5860cad1" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-03 21:57</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c29492f7789');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7789&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c294935778a"><i></i></label></td><td>全体</td><td class="sorting_1">2026491199</td><td>彭湃</td><td>教务处</td><td></td><td></td><td>2026491199</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026491199_ZY_179438260696493cd73e58e-782a-4597-bd6a-72ffc2902468" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-11 15:36</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c294935778a');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c294935778a&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test" value="26ef84e8a13dda7b01a17c294935778b"><i></i></label></td><td>全体</td><td class="sorting_1">2026491200</td><td>陈照轩</td><td>教务处</td><td></td><td></td><td>2026491200</td><td><a href="/b/wlxt/kczy/xszy/teacher/downloadFile/2026-2027-1152229508/2026491200_ZY_179447362472329538a8ee5-26c5-4de0-9579-17278e654c2c" style="color:#1392f1"><i class="webicon-appendix"></i></a></td><td>2026-11-12 16:53</td><td><span class="do">未批改</span></td><td></td><td></td><td class=" manual"><a href="javascript:void(0);" onclick="openSzcjgbsj('26ef84e8a13dda7b01a17c294935778b');" class="btn"><i class="webicon-edit" style=""></i>批阅</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c294935778b&amp;flag=yjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a></td></tr></tbody></table><div class="dataTables_info" id="done_info" role="status" aria-live="polite">共 48 条数据</div><div class="dataTables_paginate paging_simple_numbers" id="done_paginate"><a class="paginate_button previous disabled" aria-controls="done" data-dt-idx="0" tabindex="0" id="done_previous"></a><span></span><a class="paginate_button next disabled" aria-controls="done" data-dt-idx="1" tabindex="0" id="done_next"> </a></div><div class="dataTables_length" id="done_length"><label>每页显示 <select name="done_length" aria-controls="done" class=""><option value="-1">All</option></select> </label></div></div>
+							</div>
+							<div id="tabdiv2" class="tabdiv">
+								<div id="undo_wrapper" class="dataTables_wrapper no-footer"><table id="undo" style="width: 100%" class="dataTable no-footer" role="grid" aria-describedby="undo_info"><thead><tr role="row"><th style="width: 20px;" class="sorting_disabled" rowspan="1" colspan="1" aria-label=""><input type="checkbox" class="head-checkbox"></th><th class="hidden-480 sorting" tabindex="0" aria-controls="undo" rowspan="1" colspan="1" aria-label="分组: 以升序排列此列" style="width: 70px;">分组</th><th class="hidden-480 sorting_asc" tabindex="0" aria-controls="undo" rowspan="1" colspan="1" aria-sort="ascending" aria-label="学号: 以降序排列此列" style="width: 110px;">学号</th><th class="hidden-480 sorting" tabindex="0" aria-controls="undo" rowspan="1" colspan="1" aria-label="姓名: 以升序排列此列" style="width: 120px;">姓名</th><th class="hidden-480 sorting_disabled" rowspan="1" colspan="1" aria-label="院系" style="width: 130px;">院系</th><th class="hidden-480 sorting_disabled" rowspan="1" colspan="1" aria-label="班级" style="width: auto;">班级</th><th class="hidden-480 sorting_disabled" rowspan="1" colspan="1" aria-label="下载时间" style="width: 170px;">下载时间</th><th class="manual sorting_disabled" rowspan="1" colspan="1" aria-label="操作" style="width: auto;">操作</th></tr></thead><tbody><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test2" value="26ef84e8a13dda7b01a17c29492f7763"><i></i></label></td><td>全体</td><td class="sorting_1">2025316185</td><td>贾欣媛</td><td>集成电路学院</td><td></td><td>2026-11-12 08:38:20</td><td class=" manual"><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7763&amp;flag=wjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a>  </td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test2" value="26ef84e8a13dda7b01a17c29492f7764"><i></i></label></td><td>全体</td><td class="sorting_1">2025316193</td><td>吴宗桓</td><td>集成电路学院</td><td></td><td></td><td class=" manual"><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7764&amp;flag=wjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a>  </td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test2" value="26ef84e8a13dda7b01a17c29492f7768"><i></i></label></td><td>全体</td><td class="sorting_1">2026210947</td><td>李俞波</td><td>集成电路学院</td><td></td><td></td><td class=" manual"><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7768&amp;flag=wjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a>  </td></tr><tr role="row" class="even"><td> <label class="mycheck"><input type="checkbox" name="test2" value="26ef84e8a13dda7b01a17c29492f7771"><i></i></label></td><td>全体</td><td class="sorting_1">2026210992</td><td>张嘉琪</td><td>集成电路学院</td><td></td><td></td><td class=" manual"><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f7771&amp;flag=wjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a>  </td></tr><tr role="row" class="odd"><td> <label class="mycheck"><input type="checkbox" name="test2" value="26ef84e8a13dda7b01a17c29492f777e"><i></i></label></td><td>全体</td><td class="sorting_1">2026310891</td><td>许致远</td><td>集成电路学院</td><td></td><td>2026-11-12 18:14:23</td><td class=" manual"><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&amp;zyid=26ef84e8a13dda7b01a17c2948f47756&amp;xszyid=26ef84e8a13dda7b01a17c29492f777e&amp;flag=wjzy" class="btn reviewBtn"><i class="webicon-edit" style=""></i>代交</a>  </td></tr></tbody></table><div class="dataTables_info" id="undo_info" role="status" aria-live="polite">共 5 条数据</div><div class="dataTables_paginate paging_simple_numbers" id="undo_paginate"><a class="paginate_button previous disabled" aria-controls="undo" data-dt-idx="0" tabindex="0" id="undo_previous"></a><span></span><a class="paginate_button next disabled" aria-controls="undo" data-dt-idx="1" tabindex="0" id="undo_next"> </a></div><div class="dataTables_length" id="undo_length"><label>每页显示 <select name="undo_length" aria-controls="undo" class=""><option value="-1">All</option></select> </label></div></div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="searchcon" class="hide">
+        <div class="fl course-w clearfix" style="" id="searchpanel">
+            <div class="notice clearfix">
+                <div class="tit clearfix">
+                    <span class="xuetang left">课内搜索</span>
+                </div>
+            </div>
+            <div class="detail clearfix">
+                <form action="" name="form" method="get">
+                    <div class="note_search kenei">
+                    </div>
+                    <div class="navbar" style="margin-top:10px">
+                        
+                        
+                        <a href="javascript:void(0)" class="active" id="all" onclick="tabchange(0)">全部 (<span class="count-0">0</span>)</a>
+                        
+                        <a href="javascript:void(0)" class="" id="all" onclick="tabchange(1)">公告 (<span class="count-1">0</span>)</a>
+                        
+                        <a href="javascript:void(0)" class="" id="all" onclick="tabchange(2)">文件 (<span class="count-2">0</span>)</a>
+                        
+                        <a href="javascript:void(0)" class="" id="all" onclick="tabchange(3)">作业 (<span class="count-3">0</span>)</a>
+                        
+                        <a href="javascript:void(0)" class="" id="all" onclick="tabchange(4)">讨论 (<span class="count-4">0</span>)</a>
+                        
+                        <a href="javascript:void(0)" class="" id="all" onclick="tabchange(5)">答疑 (<span class="count-5">0</span>)</a>
+                        
+                        <a href="javascript:void(0)" class="" id="all" onclick="tabchange(6)">笔记 (<span class="count-6">0</span>)</a>
+                        
+                        
+                    </div>
+                    <ul class="tablist">
+                        <li attr-id="all" style="" id="alltab">
+                            <div id="ggdiv" class="listpanel hidden" style="margin-top: 24px;">
+                                <div class="title">
+                                  	  公告<a onclick="tabchange(1)" class="more">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                               </div>
+                                <table id="ggalltable" class="table dataTable nonum"> </table>
+                            </div>
+ 							<div id="kjdiv" class="listpanel hidden">
+                                <div class="title">
+                             	      文件<a onclick="tabchange(2)" class="more">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                                </div>
+                                <table id="kjalltable" class="table biji dataTable">   </table>
+                            </div>
+                            <div id="zydiv" class="listpanel hidden">
+                                <div class="title">
+                                 	   作业<a onclick="tabchange(3)" class="more">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                                </div>
+                                <table id="zyalltable" class="table zuoye dataTable"> </table>
+                            </div>
+                             <div id="tldiv" class="listpanel hidden">
+                                <div class="title">
+                                	讨论<a class="more" onclick="tabchange(4)">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                               </div>
+                                   <table id="bbsalltable" class="table taolun dataTable">  </table>
+                            </div>
+ 							<div id="dydiv" class="listpanel hidden">
+                                <div class="title">
+                              	     答疑<a class="more" onclick="tabchange(5)">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                                </div>
+                                <table id="dyalltable" class="table biji dataTable">   </table>
+                            </div>
+                            <div id="bjdiv" class="listpanel hidden">
+                                <div class="title">
+                              	      笔记<a class="more" onclick="tabchange(6)">
+										<span>更多</span><i class="webicon-more2"></i></a>
+                                </div>
+                                <table id="bjalltable" class="table biji dataTable"></table>
+                            </div>
+                        </li>
+                        <li style="" id="other">
+						<table id="examplesearch" class="nonum"></table>
+                        </li>
+                    </ul>
+                </form>
+            </div>
+        </div>
+    </div>
+  
+                        <div id="tabdiv2" class="tabdiv">
+                            <table id="undo" style="width: 100%">
+                            </table>
+                        </div>
+                    </div>
+                </div>
+ 
+    </div>
+
+<!--初始化代码-->
+<script>
+
+    $(document).ready(function() {
+        initdone();
+        initundo();
+        $(function() {
+        	 function stripHtmlTags(str) {
+                 return str.replace(/<[^>]*>/g, '');
+               }
+        	//把实体格式字符串转义成HTML格式的字符串
+        		function escapeStringHTML(str) {
+        		    str = str.replace(/&lt;/g,'<');
+        		    str = str.replace(/&gt;/g,'>');
+        		    str = str.replace(/&amp;/g,'&');
+        		    str = str.replace(/&quot;/g,'"');
+        		    return str;
+        		}
+            //下拉面板显示隐藏
+            $("#moreSee").click(function(event) {//debugger;
+                if ($(".show-hide").hasClass('active')) {
+                    $(".show-hide").removeClass('active');
+                    $(this).removeClass('active');
+                } else {
+                    $(".show-hide").addClass('active');
+                    $(this).addClass('active');
+                }
+
+            });
+            //展示作业信息
+            var detailUrl = "/b/wlxt/kczy/zy/teacher/detail";
+            MyApp.post(detailUrl,{id:"26ef84e8a13dda7b01a17c2948f47756"},function(data){
+                var zysm=data.object.nrStr;
+                $("#zysm").html(MyApp.escapeChars(zysm).replace(/&nbsp;/g, ' '));
+                if (window.MathJax && MathJax.Hub) {
+                    MathJax.Hub.Queue(["Typeset", MathJax.Hub, "zysm"]);
+                }
+            });
+        });
+
+
+        $('tbody').on('click', 'tr', function() { //选中行
+            // $(this).toggleClass('selected');
+            var dom = $(this).find('[name=test]:checkbox');
+            var proCK = $(dom).prop('checked');
+            if (proCK == true) {
+                $(dom).prop("checked", false)
+            } else {
+                $(dom).prop("checked", true)
+            }
+
+        });
+
+
+        $("#all_checked1").click(function() {
+            var thisc = $(this).prop("checked");
+            $(this).parents('table').find('[name=test]:checkbox').each(function(index, el) {
+                $(el).prop('checked', thisc);
+            });
+        });
+        $("#all_checked2").click(function() {
+            var thisc = $(this).prop("checked");
+            $(this).parents('table').find('[name=test]:checkbox').each(function(index, el) {
+                $(el).prop('checked', thisc);
+            });
+        });
+
+       
+         
+        $('.licenter').on('click',function () {
+            $(this).prev().addClass('sect')
+        })
+
+    });
+
+
+    function initdone() {
+     //   debugger
+        var sUrl;
+        
+        sUrl = "/res/app/wlxt/js/plugin/datatable/i18n/chinese.json";
+        
+
+        
+        var  mdt= MyApp.createServerTable({
+            "table":$("#done"),
+            "head":{
+                "columnMap":{"qzmc":wlxtlang_fenzu,
+                    "xh":wlxtlang_xuehao,"xm":wlxtlang_xingming,
+                    "dwmc":wlxtlang_yuanxi,"bm":wlxtlang_banji,
+                    "xzsj":wlxtlang_xiazaishijian,
+                    "scr":"上交人",
+                    "zyfjid":"附件",
+                    "scsj":wlxtlang_shangjiaoshijian,
+                    "pyzt":wlxtlang_zhuangtai,"cj":wlxtlang_chengji,
+                    "jsm":wlxtlang_piyuejiaoshi}
+            },
+            "body":{
+                "checkBox":function(row){
+                    return ' <label class="mycheck"><input type="checkbox" name="test" value="'+row.xszyid+'"><i></i></label>';
+                },
+                "control":function(data){
+
+                    var youxiu = '<a href="/f/wlxt/kczy/xszy/teacher/zuoyesheyou?wlkcid=2026-2027-1152229508&xszyid=' + data.xszyid + '&zyid='+data.zyid+'"   class="btn"><i class="icon iconfont icon-a-121" style="color: #fe8125;font-size: 22px;"></i>'+wlxtlang_pingyou+'</a>'
+                    var quxiaoyouxiu = '<a href="javascript:void(0);" onclick="quxiaoyouxiu(\''+data.xszyid+'\',\''+data.wlkcid+'\')" class="btn"><i class="icon iconfont icon-a-121" style="font-size: 22px;"></i>'+wlxtlang_quxiao+'</a>'
+                    var youxiuzt =''
+
+                  /*   if(data.sfyx == '是'){
+                        youxiuzt = quxiaoyouxiu
+                    }else{
+                        youxiuzt = youxiu
+                    } */
+
+
+                    //判断是否是第一份作业
+                    return '<a href="javascript:void(0);" onclick="openSzcjgbsj(\''+ data.xszyid +'\');" class="btn"><i class="webicon-edit" style=""></i>'+wlxtlang_piyue+'</a>' +
+                        '<a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&zyid=26ef84e8a13dda7b01a17c2948f47756&xszyid=' + data.xszyid + '&flag=yjzy" class="btn reviewBtn" ><i class="webicon-edit" style=""></i>'+wlxtlang_daijiaozuoye+'</a>' +
+                        youxiuzt;
+                    //return '<a href="/f/wlxt/kczy/xszy/teacher/beforePiYue?wlkcid=2026-2027-1152229508&xszyid=' + data.xszyid + '" class="btn reviewBtn" ><i class="webicon-edit" style=""></i>'+wlxtlang_piyue+'</a><a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&zyid=26ef84e8a13dda7b01a17c2948f47756&xszyid=' + data.xszyid + '&flag=yjzy" class="btn reviewBtn" ><i class="webicon-edit" style=""></i>'+wlxtlang_daijiaozuoye+'</a>  ';
+                },
+                "columnsDIY":{
+                    "qzmc":{
+                        "mDataProp":function(row){
+                            var qzmc = row.qzmc;
+                            
+                            return qzmc;
+                        },
+                        "oldName":"qzmc",
+                        "bSortable" : true,
+                        "sWidth" : "46",
+                    } ,
+                    "xh":{
+                        "bSortable" : true,
+                        "sWidth" : "94",
+                    } ,
+                    "bm":{
+                        "sWidth" : 50,
+                    } ,
+                    "scr":{
+                        "sWidth" : "53",
+                    } ,
+                    "xm":{
+                        "bSortable" : true,
+                        "sWidth" : "60",
+                    } ,
+                    "dwmc":{
+                        //                       "bSortable" : true,
+                        "sWidth" : "50",
+                    },
+                    "zyfjid":{
+                        "mDataProp":function(row){
+                            	var	title =   row.zynrStr.replace(/<\/?[^>]*>/g,'') ;
+                        	    title = title.replace(/<[^>]+>|&[^>]+;/g, ''); //去除HTML Tag
+                        	/*   title = title.replace(/[|]*n/, '') //去除行尾空格
+                        	  title = title.replace(/&npsp;/ig, ''); //去掉npsp */
+                        	 
+                            if (row.zyfjid == ""){
+								 if (row.zynrStr == ""){
+                                 		return '<span class="doing">无</span>';
+	                                 }else{
+	                                	 return '<span class="doing">无 <span     title = "'+title+'" class="icon iconfont icon-a-bianzu3"></span></span>';	
+	                                }
+                            } else {
+                            	if (row.zynrStr == ""){
+                                   return '<a href="/b/wlxt/kczy/xszy/teacher/downloadFile/'+row.wlkcid+'/'+row.zyfjid+'" style="color:#1392f1" ><i class="webicon-appendix"></i></a>';
+                                 }else{
+                                	 return '<a href="/b/wlxt/kczy/xszy/teacher/downloadFile/'+row.wlkcid+'/'+row.zyfjid+'" style="color:#1392f1" ><i class="webicon-appendix"></i></a> <span  title = "'+title+'" class="icon iconfont icon-a-bianzu3"></span>';	
+                                }
+                            }
+                                
+                        
+                        },"sWidth" : "52",
+                        "oldName":"zyfjid", //如果想格式化某一列的同时又起到排序的效果，应该再将此值加上。
+                        "bSortable" : true
+                    },
+                    "pyzt":{
+                        "mDataProp":function(row){
+                            var zybj = "" //判断补交状态
+                            if (row.sfbj=='是') {
+                                zybj = '<span class="zybj">补交</span>'
+                            }
+                            if (row.pyzt == "已批改") {
+                                if (row.sfyx == "是") {
+                                    return '<span class="done">' +zybj + wlxtlang_yipigai + '<i class="icon iconfont icon-a-121" style="color: #fe8125;font-size: 22px;vertical-align: middle;margin-left: -4px;"></i></span>';
+                                } else {
+                                    return '<p class="done">' +zybj + wlxtlang_yipigai + '</p>';
+                                }
+                            } else if (row.pyzt == "未批改")
+                                return '<span class="do">' +zybj +wlxtlang_weipigai+'</span>';
+                            else if (row.pyzt == "批改中")
+                                return '<span class="doing">' +zybj +wlxtlang_pigaizhong+'</span>';
+                            else
+                                return '<span class="doing"></span>';
+
+
+                        },
+                        "oldName":"pyzt", //如果想格式化某一列的同时又起到排序的效果，应该再将此值加上。
+                        "sWidth" : "62",
+                        "bSortable" : true
+                    },
+                    "cj":{
+                        "mDataProp":function(row){
+                            if(row.pyzt != "已批改"){
+                                return "";
+                            }
+                            if(row.cj>=0){
+                                return row.cj;
+                            }else{//已批改
+                                
+                                return row.djzcj;
+                                
+                                
+                            }
+                        },
+                        "oldName":"cj", //如果想格式化某一列的同时又起到排序的效果，应该再将此值加上。
+                        "sWidth" : "48",
+                        "bSortable" : true
+                    },
+
+                    "jsm":{
+                        "sWidth" : "100",
+                        "sWidth" : "60",
+                        "bSortable" : true
+                    },
+                    "xzsj":{
+                        "sWidth" : "90",
+                        "bSortable" : true
+                    },
+                    "scsj":{
+                    	 "mDataProp":function(row){
+                                 return row.scsjStr;
+                         },
+                    	 "sWidth" : "90",
+                    	 "oldName":"scsj", //如果想格式化某一列的同时又起到排序的效果，应该再将此值加上。
+                    	 "bSortable" : true	
+                    }
+                }
+            },
+            "url":'/b/wlxt/kczy/xszy/teacher/getDoneInfo',
+            "getId":function(row){
+                return row.xszyid;
+            },
+            "defaultSort":{"asc":"xh"},//function 的列不能排序 roleId
+            "settings":{
+//        	   "iDisplayLength":15,
+                "iDisplayLength":-1,
+                "aLengthMenu": [ [-1],["All"] ],
+                "oLanguage":{sUrl: sUrl},
+            },
+            "autoWidth":false,
+            "scrollX":'300',
+            "defaultSearchCondition":[{"name":"zyid","value":"26ef84e8a13dda7b01a17c2948f47756"},{"name":"wlkcid","value":"2026-2027-1152229508"}]
+        });
+    }
+
+
+    function initundo() {
+        var sUrl;
+        
+        sUrl = "/res/app/wlxt/js/plugin/datatable/i18n/chinese.json";
+        
+
+        
+        var  mdt= MyApp.createServerTable({
+            "table":$("#undo"),
+            "head":{
+                "columnMap":{"qzmc":wlxtlang_fenzu,"xh":wlxtlang_xuehao,"xm":wlxtlang_xingming,"dwmc":wlxtlang_yuanxi,"bm":wlxtlang_banji,"xzsj":wlxtlang_xiazaishijian}
+            },
+            "body":{
+                "checkBox":function(row){
+                    return ' <label class="mycheck"><input type="checkbox" name="test2" value="'+row.xszyid+'"><i></i></label>';
+                },
+                "control":function(row){
+                    return '<a href="/f/wlxt/kczy/xszy/teacher/daijiaoGeren?wlkcid=2026-2027-1152229508&zyid=26ef84e8a13dda7b01a17c2948f47756&xszyid=' + row.xszyid + '&flag=wjzy" class="btn reviewBtn" ><i class="webicon-edit" style=""></i>'+wlxtlang_daijiaozuoye+'</a>  ';
+                },
+                "columnsDIY":{
+                    "qzmc":{
+                        "mDataProp":function(row){
+                            var qzmc = row.qzmc;
+                            
+                            return qzmc;
+                        },
+                        "oldName":"qzmc",
+                        "sWidth" : "70",
+                        "bSortable" : true
+                    },
+                    "xm":{
+                        "sWidth" : "120",
+                        "bSortable" : true
+                    },
+                    "xh":{
+                        "bSortable" : true,
+                        "sWidth" : "110",
+                    } ,
+                    "dwmc":{
+                        "sWidth" : "130",
+                    }
+
+                    ,
+                    "xzsj":{
+                        "sWidth" : "170",
+                    }
+                }
+            },
+            "url":'/b/wlxt/kczy/xszy/teacher/getUndoInfo',
+            "getId":function(row){
+                return row.xszyid;
+            },
+            "defaultSort":{"asc":"xh"},//function 的列不能排序 roleId
+            "settings":{
+//				"iDisplayLength":30,
+                "iDisplayLength":-1,
+                "aLengthMenu": [ [-1],["All"] ],
+                "oLanguage":{sUrl: sUrl},
+            },
+            "defaultSearchCondition":[{"name":"zyid","value":"26ef84e8a13dda7b01a17c2948f47756"},{"name":"wlkcid","value":"2026-2027-1152229508"}]
+        });
+    }
+
+    //设置补交作业时间 按钮
+    function openSzbjzysj_button() {
+        zeroModal.show({
+            title: "设置作业补交时间", 
+            url: '/f/wlxt/kczy/xszy/teacher/beforeBjzysj?zyid=26ef84e8a13dda7b01a17c2948f47756',
+            width: '600px',
+            height: '280px',
+            overlay: false,
+            cancel: true,
+            ok:true,
+            okFn: function(opt) {
+                MyApp.submitFileForm('/b/wlxt/kczy/zy/teacher/bjzysj','form_bjzysj',function(data) {
+                    if(data.result == 'success'){
+                        Modal({
+                            type: data.result,
+                            content: data.msg,
+                            contentDetail: "  "
+                        });
+                        window.location.href ="/f/wlxt/kczy/xszy/teacher/beforePageList?zyid=26ef84e8a13dda7b01a17c2948f47756&wlkcid=2026-2027-1152229508";
+                    }else{
+                        Modal({
+                            type: "regest",
+                            content: data.msg,
+                            contentDetail: " "
+                        });
+                    }
+                });
+            }
+        });
+    };
+    //设置成绩公布时间 按钮
+    function openSzcjgbsj_button() {
+        zeroModal.show({
+            title: "设置成绩公布时间",
+            url: '/f/wlxt/kczy/xszy/teacher/beforeSzcjgbsj?zyid=26ef84e8a13dda7b01a17c2948f47756',
+            width: '600px',
+            height: '280px',
+            overlay: false,
+            cancel: true,
+            ok:true,
+            okFn: function(opt) {
+                MyApp.submitFileForm('/b/wlxt/kczy/zy/teacher/szcjgbsj','form_cjgbsj',function(data) {
+                    if(data.result == 'success'){
+                        Modal({
+                            type: data.result,
+                            content: data.msg,
+                            contentDetail: "  "
+                        });
+                    }else{
+                        Modal({
+                            type: "regest",
+                            content: data.msg,
+                            contentDetail: " "
+                        });
+                    }
+                });
+            }
+        });
+    };
+  function  quxiaoyouxiu(xszyid,wlkcid){
+	  
+	  $.ajax({
+          type : 'get',
+          url : '/b/wlxt/kczy/xszy/teacher/quxiaoYouxi',
+          data:{xszyid:xszyid,wlkcid:wlkcid},
+          dataType : 'json',
+          success : function(data) {
+              if(data.result=="success"){// 
+            	  Modal({
+                      type: data.result,
+                      content: data.msg,
+                      contentDetail: "  "
+                  });
+            	  window.location.href ="/f/wlxt/kczy/xszy/teacher/beforePageList?zyid=26ef84e8a13dda7b01a17c2948f47756&wlkcid=2026-2027-1152229508";
+              }else{
+                  Modal({
+                      type: "regest",
+                      content: data.msg,
+                      contentDetail: " "
+                  });
+              }
+          }
+              
+	  })
+	  
+	  
+  }
+    //教师开始批改第一份作业时，弹出窗口，询问是否设置成绩公布时间
+    function openSzcjgbsj(xszyid) {
+        //判断第一份作业
+        var wlkcid = '2026-2027-1152229508';
+        $.ajax({
+            type : 'get',
+            url : '/b/wlxt/kczy/xszy/teacher/checkIfFirst',
+            data:{zyid:'26ef84e8a13dda7b01a17c2948f47756',wlkcid:'2026-2027-1152229508'},
+            dataType : 'json',
+            success : function(data) {
+                if(data.result=="success"){//第一次批改
+                    zeroModal.show({
+                        title: "设置成绩公布时间",//设置成绩公布时间
+                        url: '/f/wlxt/kczy/xszy/teacher/beforeSzcjgbsj?zyid=26ef84e8a13dda7b01a17c2948f47756',
+                        width: '600px',
+                        height: '280px',
+                        overlay: false,
+                        cancel: true,
+                        ok:true,
+                        okFn: function(opt) {
+                            MyApp.submitFileForm('/b/wlxt/kczy/zy/teacher/szcjgbsj','form_cjgbsj',function(data) {
+                                if(data.result == 'success'){
+                                    window.location.href= "/f/wlxt/kczy/xszy/teacher/beforePiYue?wlkcid="+wlkcid+"&xszyid="+xszyid;
+                                }else{
+                                    Modal({
+                                        type: "regest",
+                                        content: data.msg,
+                                        contentDetail: " "
+                                    });
+                                }
+                            });
+                        },
+                        cancelFn: function(opt) {window.location.href= "/f/wlxt/kczy/xszy/teacher/beforePiYue?wlkcid="+wlkcid+"&xszyid="+xszyid;},
+                    });
+
+                }else{
+                    window.location.href= "/f/wlxt/kczy/xszy/teacher/beforePiYue?wlkcid="+wlkcid+"&xszyid="+xszyid;
+                }
+            }
+        });
+
+
+    };
+    //批量批改作业 plpgzy
+    function plpgzy(){
+        var els= $('[name=test]:checkbox:checked');
+        if(els.length<1){
+            Modal({
+                type: "regest",
+                content:  "请勾选",// 请勾选
+                contentDetail:" "//wlxtlang_qingxuanzedaorukechengjidaorulanmu
+            })
+            return false;
+        }
+        var xszyids=new Array();
+        $('[name=test]:checkbox:checked').each(function(index, el) {
+            var xszyid=$(el).val();
+            if(!isEmpty(xszyid)){
+                xszyids.push(xszyid);
+            }
+        });
+
+        if(xszyids.length>0){
+            zeroModal.show({
+                title: "批量批改作业",//批量批改作业
+                url: '/f/wlxt/kczy/xszy/teacher/beforePlpgzy?zyid=26ef84e8a13dda7b01a17c2948f47756&xszyids='+xszyids,
+                width: '600px',
+                height: '410px',
+                overlay: false,
+                cancel: true,
+                ok:true,
+                okFn: function(opt) {
+                    MyApp.submitFileForm('/b/wlxt/kczy/xszy/teacher/plPiYueSave','form_plpgzy',function(data) {
+                        if(data.result == 'success'){
+                            MyApp.showResult(data,function () {
+                                window.location.reload();
+                            });
+                        }else{
+                            Modal({
+                                type: "regest",
+                                content: data.msg,
+                                contentDetail: " "
+                            });
+                        }
+                    });
+                }
+            });
+        }else{
+            Modal({
+                type: "regest",
+                content:  "请勾选",
+                contentDetail:" "//wlxtlang_qingxuanzedaorukechengjidaorulanmu
+            })
+        }
+
+    }
+
+
+    function openTk() {
+        zeroModal.show({
+            title: wlxtlang_piliangshangchuanchengji,
+            url: '/f/wlxt/kczy/xszy/teacher/beforePLSZ?zyid=26ef84e8a13dda7b01a17c2948f47756',
+            width: '600px',
+            height: '300px',
+            overlay: false,
+            cancel: true,
+            ok:true,
+            okFn: function(opt) {
+                console.log(opt);
+                MyApp.submitFileForm('/b/wlxt/kczy/xszy/teacher/szpycj','form_sn_y1',function(data) {
+                    MyApp.showResult(data,function() {
+                        window.location.reload();
+                    });
+                });
+                return false;
+            }
+        });
+    };
+    
+    
+    /* ============ 批量下载：统一工具函数 ============ */
+
+ // 收集已勾选的学生作业 id（统一用 name=test 的复选框）
+ function getCheckedXszyids(){
+     var ids = [];
+     $('[name=test]:checkbox:checked').each(function(){
+         var v = $(this).val();
+         if(v){ ids.push(v); }
+     });
+     return ids;
+ }
+
+ // 精确识别 Mac Safari（排除 Chrome/Edge/Firefox，不依赖 Macintosh 字符串）
+ function isMacSafari(){
+     var ua = navigator.userAgent.toLowerCase();
+     // 含有 chrome/edge/firefox 关键字就不是纯 safari
+     if(/chrome|crios|edg|firefox|fxios/.test(ua)) return false;
+     // 剩下的是 Safari（包含 iOS Safari 和 macOS Safari）
+     return /safari/.test(ua);
+ }
+
+ function triggerDownload(url){
+	    // 统一使用隐藏 iframe 触发下载，避免 Chrome 页面跳转
+	    var f = document.createElement('iframe');
+	    f.style.display = 'none';
+	    f.src = url;
+	    document.body.appendChild(f);
+	    setTimeout(function(){
+	        try{ if(f && f.parentNode){ f.parentNode.removeChild(f); } }catch(e){}
+	    }, 60 * 1000);
+	}
+
+ /* ============ 主流程：批量下载学生作业（Excel + 附件压缩包） ============ */
+ function batchDownload(){
+     var ids = getCheckedXszyids();
+console.log("11:"+ids)
+     if(ids.length === 0){
+         Modal({
+             type: "regest",
+             content: wlxtlang_piliangxiazaishibaitishi,
+             contentDetail: " "
+         });
+         return;
+     }
+
+     // 第 1 步：让后端按 ids 准备作业内容 Excel
+     $.ajax({
+         type: 'post',
+         url: '/b/wlxt/kczy/xszy/teacher/exportXynrExcelsession',
+         traditional: true,
+         data: { "xszyids[]": ids.join(','),  wlkcid: "2026-2027-1152229508" },
+         dataType: 'json'
+     }).done(function(excelRes){
+         if(excelRes && excelRes.result === "success"){
+             triggerDownload(
+                 "/b/wlxt/kczy/xszy/teacher/exportXynrExcel?wlkcid=2026-2027-1152229508&zyid=26ef84e8a13dda7b01a17c2948f47756&_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e"
+             );
+         } else {
+             Modal({
+                 type: "regest",
+                 content: wlxtlang_piliangxiazaishibai,
+                 contentDetail: " "
+             });
+         }
+
+         // 第 2 步：拿附件 wjids
+         $.ajax({
+             type: 'post',
+             url: '/b/wlxt/kczy/xszy/teacher/getFileIdList',
+             traditional: true,
+             data: { "xszyids[]": ids.join(','),  wlkcid: "2026-2027-1152229508" },
+             dataType: 'json'
+         }).done(function(fjRes){
+             if(!fjRes || fjRes.result !== "success" || !fjRes.object || fjRes.object.length === 0){
+                 return; // 无附件则不下载压缩包
+             }
+
+             var wjids = fjRes.object;
+             console.log("2:"+wjids)
+              // ... 前面的代码保持不变 ...
+				$.ajax({
+				    type: 'post',
+				    url: '/b/kc/wj_wjb/batchDownloadSelectAffix/2026-2027-1152229508',
+				    traditional: true,
+				    data:{"wjids[]":wjids},
+				    dataType: 'json'
+				}).done(function(prep){
+				    if(prep && prep.message === "success"){
+				        // 延迟一下，确保后端 Session 已准备好
+				        var delay = isMacSafari() ? 1500 : 500; 
+				        setTimeout(function(){
+				            // 补齐 wlkcid 参数（如果后端需要），统一用 iframe 触发
+				            triggerDownload("/b/kc/wj_wjb/batchDownload?_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e");
+				        }, delay);
+				    } else {
+				        Modal({
+				            type: "regest",
+				            content: wlxtlang_piliangxiazaishibai,
+				            contentDetail: " "
+				        });
+				    }
+				});
+         });
+     });
+ }
+
+ /* ============ 批量下载已批改作业评语附件 ============ */
+ function batchDownloadpyfj(){
+     var ids = getCheckedXszyids();
+
+     if(ids.length === 0){
+         Modal({
+             type: "regest",
+             content: "批量下载已批改作业失败 请先勾选学生再进行下载！",
+             contentDetail: " "
+         });
+         return;
+     }
+
+     $.ajax({
+         type: 'post',
+         url: '/b/wlxt/kczy/xszy/teacher/getpyfjFileIdList',
+         traditional: true,
+         data:{"xszyids[]":ids.join(','),"wlkcid":"2026-2027-1152229508"},
+         dataType: 'json'
+     }).done(function(data){
+         if(data && data.result === "success" && data.object && data.object.length > 0){
+             var wjids = data.object;
+             $.ajax({
+                 type: 'post',
+                 url: '/b/kc/wj_wjb/batchDownloadPyfjSelectAffix/2026-2027-1152229508',
+                 traditional: true,
+                 data:{"wjids[]":wjids},
+                 dataType: 'json'
+             }).done(function(prep){
+                 if(prep && prep.message === "success"){
+                     var delay = isMacSafari() ? 1500 : 0;
+                     setTimeout(function(){
+                         triggerDownload("/b/kc/wj_wjb/batchDownloadPyfj?_csrf=35ec9233-3fac-48e4-a819-5011b5de4f4e");
+                     }, delay);
+                 } else {
+                     Modal({
+                         type: "regest",
+                         content: "所选已批改作业附件不存在",
+                         contentDetail: " "
+                     });
+                 }
+             });
+         } else {
+             Modal({
+                 type: "regest",
+                 content: "所选已批改作业附件不存在",
+                 contentDetail: " "
+             });
+         }
+     });
+ }
+ //判断字符是否为空的方法
+   function isEmpty(obj){
+       if(typeof obj == "undefined" || obj == null || obj == ""){
+           return true;
+       }else{
+           return false;
+       }
+   }
+   function seeMore() {
+       if ($(".show-hide").hasClass('active')) {
+           $(".show-hide").removeClass('active');
+           $(this).removeClass('active');
+       } else {
+           $(".show-hide").addClass('active');
+           $(this).addClass('active');
+       }
+   }
+ 
+
+    function batchUpdate(){
+        var els= $('[name=test2]:checkbox:checked');
+        if(els.length<1){
+            Modal({
+                type: "regest",
+                content:  wlxtlang_piliangyijiaoshibai,
+                contentDetail:" "//wlxtlang_qingxuanzedaorukechengjidaorulanmu
+            })
+            return false;
+        }
+        var info=wlxtlang_quedingzhiweiyijioa;
+        MyApp.showConfirm(info,function(){
+            var xszyids=new Array();
+            $('[name=test2]:checkbox:checked').each(function(index, el) {
+                var xszyid=$(el).val();
+                if(!isEmpty(xszyid)){
+                    xszyids.push(xszyid);
+                }
+            });
+
+            $.ajax({
+                type : 'post',
+                url : '/b/wlxt/kczy/xszy/teacher/plswyj',
+                data:{"zyid":"26ef84e8a13dda7b01a17c2948f47756","xszyids":xszyids},
+                dataType : 'json',
+                success : function(data) {
+                    MyApp.showResult(data,function() {
+                        window.location.reload();
+                    });
+                }
+            });
+        });
+    }
+</script>
+
+
+
+	<link rel="stylesheet" type="text/css" href="/res/app/wlxt/css/table.css?v=855">
+
+    <!--返回顶部-->
+    <div class="right_btn ">
+        <div id="goTopBtn" class="goTopBtn"></div>
+        <div class="erweima">
+            <div class="codedee">
+                <div class="right-triangle"></div>
+                <div class="code-img"><img src="/res/app/wlxt/img/jiaowu-erweima.png"></div>
+                <p class="zizizi">教务处官方微信公众号</p>
+            </div>
+        </div>
+    </div>
+<div id="banner_footer" class="box_8 wewe ">
+    <div class="w flex-row deded ">
+        <div class=" width51"><img class="image_6" referrerpolicy="no-referrer" src="/res/app/wlxt/img/shouye_img/LOGO_white.png"></div>
+        <div class="flex_1">
+            <div class="dis_flex">
+                <div class="text_17">问题反馈邮箱</div>
+                <div class="text_18 flex_1"><a href="" id="emailHref">learn2018<img src="/res/images/emailpic.svg" style="width: 17px;height: 16px;vertical-align:middle;cursor: pointer;fill: #ffffff;">tsinghua.edu.cn</a></div>
+            </div>
+            <div class="dis_flex mt10">
+                <div class="text_17">服务热线</div>
+                <div class="text_18 flex_1">010-62788122</div>
+            </div>
+        </div>
+        <div class="flex_1 cwerfd4ef">版权所有 © 清华大学</div>
+    </div>
+
+</div>
+<script>
+$(function () {
+    var obj = document.getElementById("goTopBtn");
+
+    var getScrollTop = function () {
+        return window.pageYOffset || document.documentElement.scrollTop || 0;
+    };
+
+    // 节流：用 requestAnimationFrame 合并滚动回调
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(function () {
+            ticking = false;
+            var st = getScrollTop();
+            var nearBottom = window.innerHeight + st >=
+                document.documentElement.scrollHeight - 60;
+            $('.right_btn').toggleClass('abs', nearBottom);
+            obj.style.display = st > 100 ? 'block' : 'none';
+        });
+    }, { passive: true });
+
+    // 现代浏览器自带平滑滚动，无需手动 setInterval
+    obj.onclick = function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    // 点击时再拼接邮箱，防止被爬虫抓取
+    $('#emailHref').on('click', function () {
+        $(this).attr('href', 'mailto:' + ['learn2018', '@', 'tsinghua.edu.cn'].join(''));
+    });
+});
+
+</script>
+
+
+
+</body></html>

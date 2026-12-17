@@ -180,15 +180,18 @@ def _homework_payload() -> dict[str, Any]:
 
 
 def _generation_options(
-    request: dict[str, Any], *, default_max_tokens: int = 4096
+    request: dict[str, Any],
+    *,
+    default_max_tokens: int = 4096,
+    max_token_limit: int = 16384,
 ) -> dict[str, Any]:
     """校验流式生成使用的一次模型调用参数。"""
     temperature = float(request.get("temperature", 0.2))
     if not 0 <= temperature <= 2:
         raise ValueError("temperature 必须在 0 到 2 之间")
     max_tokens = int(request.get("max_tokens", default_max_tokens))
-    if not 64 <= max_tokens <= 16384:
-        raise ValueError("max_tokens 必须在 64 到 16384 之间")
+    if not 64 <= max_tokens <= max_token_limit:
+        raise ValueError(f"max_tokens 必须在 64 到 {max_token_limit} 之间")
     thinking = bool(request.get("thinking", False))
     reasoning_effort = str(request.get("reasoning_effort", "high"))
     if reasoning_effort not in {"low", "high", "max"}:
@@ -209,9 +212,9 @@ def _homework_options(request: dict[str, Any]) -> dict[str, Any]:
     temperature = float(request.get("temperature", 0.2))
     if not 0 <= temperature <= 2:
         raise ValueError("temperature 必须在 0 到 2 之间")
-    max_tokens = int(request.get("max_tokens", 8192))
-    if not 64 <= max_tokens <= 16384:
-        raise ValueError("max_tokens 必须在 64 到 16384 之间")
+    max_tokens = int(request.get("max_tokens", 16384))
+    if not 64 <= max_tokens <= 262144:
+        raise ValueError("max_tokens 必须在 64 到 262144 之间")
     return {
         "temperature": temperature,
         "max_tokens": max_tokens,
@@ -461,7 +464,9 @@ class WorkbenchHandler(SimpleHTTPRequestHandler):
         try:
             request = _read_json_body(self)
             options = _generation_options(
-                request, default_max_tokens=4096 if kind == "classroom" else 8192
+                request,
+                default_max_tokens=4096 if kind == "classroom" else 16384,
+                max_token_limit=16384 if kind == "classroom" else 262144,
             )
             if kind == "classroom":
                 task_id = TASK_ID
